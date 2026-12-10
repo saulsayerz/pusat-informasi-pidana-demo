@@ -1,0 +1,9 @@
+# Local source material and evidence are intentionally never published.
+/docs/
+
+# Local tooling and editor state
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
