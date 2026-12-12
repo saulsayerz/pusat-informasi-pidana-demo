@@ -1,6 +1,7 @@
 import { renderData, bindData } from './data.mjs';
 import { renderCms, bindCms, getPublishedRules } from './cms.mjs';
 import { renderSchedule, renderScheduleStrip } from './schedule.mjs';
+import { renderRelevance, bindRelevance } from './relevance.mjs';
 
 const app = document.querySelector('#app');
 const announcer = document.querySelector('#announcer');
@@ -58,7 +59,7 @@ function badge(text) { return `<span class="tag">${escapeHtml(text)}</span>`; }
 function disclaimer() { return `<div class="notice disclaimer">Prototipe independen · bukan situs resmi atau nasihat hukum. Metadata dan tautan sumber dicantumkan untuk membantu penelusuran; ringkasan, status, versi, dan kutipan demo harus diverifikasi.</div>`; }
 function header(route) {
   const activePath=route.path[0]==='baca'?(route.path[1]==='uu-1-2023'?'kuhp':route.path[1]==='uu-20-2025'?'kuhap':'baca'):(route.path[0]||'');
-  const nav=[['','Beranda'],['kuhp','KUHP'],['kuhap','KUHAP'],['tematik','UU Tematik'],['peraturan','Peraturan'],['data','Data Pidana'],['artikel','Artikel'],['laporan','Laporan']];
+  const nav=[['','Beranda'],['kuhp','KUHP'],['kuhap','KUHAP'],['tematik','UU Tematik'],['peraturan','Peraturan'],['data','Data Pidana'],['artikel','Artikel'],['laporan','Laporan'],['peta-relevansi','Peta AI · demo']];
   return `<header class="site-header"><div class="utility"><div class="container"><span>Ruang baca kebijakan pidana Indonesia</span><span class="optional">Informasi · konteks · sumber · <a href="#/jadwal">Rencana & uji</a></span></div></div><div class="container masthead"><a class="brand" href="#/" aria-label="Pusat Informasi Pidana, Beranda"><span class="brand-mark" aria-hidden="true"><span>P</span></span><span><strong>Pusat Informasi Pidana</strong><small>Ruang Baca Hukum</small></span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><nav class="main-nav" id="main-nav" aria-label="Navigasi utama">${nav.map(([p,l])=>`<a href="${href(p)}" ${activePath===p?'aria-current="page"':''}>${l}</a>`).join('')}<a href="#/panduan" ${activePath==='panduan'?'aria-current="page"':''}>Panduan</a><a href="#/jadwal" ${activePath==='jadwal'?'aria-current="page"':''}>Jadwal & uji</a><a href="#/cms" ${activePath==='cms'?'aria-current="page"':''}>Studio · demo</a></nav></div></header>${disclaimer()}`;
 }
 function footer() { return `<footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="#/" style="color:#f2f0e8"><span class="brand-mark" aria-hidden="true"><span>P</span></span><span><strong>Pusat Informasi Pidana</strong><small style="color:#c3cec6">Ruang Baca Hukum</small></span></a><p>Ruang untuk menelusuri peraturan, memahami kebijakan pidana, dan membaca gagasan reformasi hukum.</p><p><strong>Prototipe independen.</strong> Bukan situs resmi dan bukan nasihat hukum. Isi serta data pada demo adalah sampel.</p></div><div><h3>Jelajahi</h3><ul><li><a href="#/peraturan">Katalog peraturan</a></li><li><a href="#/kuhp">Baca KUHP</a></li><li><a href="#/kuhap">Baca KUHAP</a></li><li><a href="#/tematik">UU tematik</a></li><li><a href="#/data">Data Pidana</a></li><li><a href="#/jadwal">Jadwal & rencana uji</a></li></ul></div><div><h3>Tentang ruang ini</h3><ul><li><a href="#/tentang">Tentang</a></li><li><a href="#/laporan">Laporan & metode</a></li><li><a href="#/aksesibilitas">Pernyataan aksesibilitas</a></li><li><a href="#/panduan">Panduan prototipe</a></li><li><a href="#/cms">Pratinjau admin</a> <span class="tag">Demo</span></li></ul></div></div><div class="footer-bottom"><span>© 2026 · Prototipe demonstrasi</span><span>Informasi hukum perlu diverifikasi pada sumber resmi.</span></div></div></footer><button type="button" class="access-toggle" aria-expanded="false" aria-controls="access-panel">Aksesibilitas</button><aside class="access-panel" id="access-panel" hidden aria-label="Panel aksesibilitas"><button type="button" class="panel-close" aria-label="Tutup panel">Tutup ×</button><h2>Pengaturan tampilan</h2><p>Preferensi ini hanya mengubah tampilan pada perangkat ini.</p><button type="button" data-access="larger">Perbesar teks</button><button type="button" data-access="normal">Teks normal</button><button type="button" data-access="contrast">Kontras tinggi</button></aside>`; }
@@ -121,7 +122,11 @@ async function render({preserveScroll=false}={}) {
  else if(section==='tematik') {title='UU Tematik';html=topicsPage();}
  else if(section==='artikel') {if(id){title='Artikel';html=articleDetail(id);}else{title='Artikel & catatan';html=articlesPage();}}
  else if(section==='laporan') {title='Laporan dan metode';html=reportsPage();}
- else if(section==='tentang') {title='Tentang';html=aboutPage();}
+  else if(section==='peta-relevansi') {
+    ({ title, html } = renderRelevance(route, baseRules, safeSource));
+    externalBind = (root, current, binding) => bindRelevance(root, current, binding, baseRules, safeSource);
+  }
+  else if(section==='tentang') {title='Tentang';html=aboutPage();}
  else if(section==='aksesibilitas') {title='Pernyataan aksesibilitas';html=accessibilityPage();}
    else if(section==='panduan') {title='Panduan demo';html=guidePage()+`<div class="container guide-shortcuts" style="padding-bottom:30px"><a class="btn primary" href="#/cms">Coba studio editorial →</a><a class="btn secondary" href="#/jadwal">Lihat jadwal kerja & rencana uji →</a></div>`;}
   else if(section==='jadwal') { const result=renderSchedule(route);title=result.title||'Jadwal & uji';html=result.html; }

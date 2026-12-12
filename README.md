@@ -11,7 +11,10 @@ python3 -m http.server 8000 --directory site
 Then open <http://localhost:8000/>. Try the public reader at `#/kuhp`, the
 regulation search at `#/peraturan`, the CMS conversion example at
 `#/cms/konversi`, the Data Pidana sample at `#/data/warehouse`, and the work
-schedule at `#/jadwal`. These are demo routes with illustrative content.
+schedule at `#/jadwal`. The optional `#/peta-relevansi` lab illustrates a
+question-to-regulation bubble map using in-browser keyword matching against the
+demo catalog. It does not invoke an AI model or send or store prompts. These
+are demo routes with illustrative content.
 
 The Pages workflow publishes only the `site/` directory and requires no
 external build or package installation. Before the first run, a repository
