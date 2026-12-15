@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T14:00:28Z",
+  "title": "Design System: Pusat Informasi Pidana",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Latar biru pucat",
+        "canonical": "#e4e9f8",
+        "tonalRamp": [
+          "oklch(0.15 0.005 271.2)",
+          "oklch(0.25 0.010 271.2)",
+          "oklch(0.35 0.015 271.2)",
+          "oklch(0.45 0.019 271.2)",
+          "oklch(0.55 0.021 271.2)",
+          "oklch(0.70 0.017 271.2)",
+          "oklch(0.85 0.010 271.2)",
+          "oklch(0.95 0.003 271.2)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Permukaan putih",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Tinta biru tua",
+        "canonical": "#15146e",
+        "tonalRamp": [
+          "oklch(0.15 0.035 271.7)",
+          "oklch(0.25 0.074 271.7)",
+          "oklch(0.35 0.106 271.7)",
+          "oklch(0.45 0.132 271.7)",
+          "oklch(0.55 0.147 271.7)",
+          "oklch(0.70 0.118 271.7)",
+          "oklch(0.85 0.074 271.7)",
+          "oklch(0.95 0.022 271.7)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Biru tua redup",
+        "canonical": "oklch(0.46 0.07 281)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 281.0)",
+          "oklch(0.25 0.035 281.0)",
+          "oklch(0.35 0.050 281.0)",
+          "oklch(0.45 0.063 281.0)",
+          "oklch(0.55 0.070 281.0)",
+          "oklch(0.70 0.056 281.0)",
+          "oklch(0.85 0.035 281.0)",
+          "oklch(0.95 0.011 281.0)"
+        ]
+      },
+      "muted-foreground": {
+        "role": "neutral",
+        "displayName": "Teks sekunder",
+        "canonical": "oklch(0.46 0.07 281)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 281.0)",
+          "oklch(0.25 0.035 281.0)",
+          "oklch(0.35 0.050 281.0)",
+          "oklch(0.45 0.063 281.0)",
+          "oklch(0.55 0.070 281.0)",
+          "oklch(0.70 0.056 281.0)",
+          "oklch(0.85 0.035 281.0)",
+          "oklch(0.95 0.011 281.0)"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Biru elektrik",
+        "canonical": "#160cf4",
+        "tonalRamp": [
+          "oklch(0.15 0.071 266.0)",
+          "oklch(0.25 0.149 266.0)",
+          "oklch(0.35 0.214 266.0)",
+          "oklch(0.45 0.268 266.0)",
+          "oklch(0.55 0.297 266.0)",
+          "oklch(0.70 0.238 266.0)",
+          "oklch(0.85 0.149 266.0)",
+          "oklch(0.95 0.045 266.0)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Biru elektrik saat hover",
+        "canonical": "#160dbb",
+        "tonalRamp": [
+          "oklch(0.15 0.058 267.4)",
+          "oklch(0.25 0.120 267.4)",
+          "oklch(0.35 0.173 267.4)",
+          "oklch(0.45 0.216 267.4)",
+          "oklch(0.55 0.240 267.4)",
+          "oklch(0.70 0.192 267.4)",
+          "oklch(0.85 0.120 267.4)",
+          "oklch(0.95 0.036 267.4)"
+        ]
+      },
+      "on-primary": {
+        "role": "neutral",
+        "displayName": "Putih di atas warna utama",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      },
+      "primary-foreground": {
+        "role": "primary",
+        "displayName": "Putih untuk aksi utama",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Permukaan sekunder",
+        "canonical": "oklch(0.90 0.04 269)",
+        "tonalRamp": [
+          "oklch(0.15 0.010 269.0)",
+          "oklch(0.25 0.020 269.0)",
+          "oklch(0.35 0.029 269.0)",
+          "oklch(0.45 0.036 269.0)",
+          "oklch(0.55 0.040 269.0)",
+          "oklch(0.70 0.032 269.0)",
+          "oklch(0.85 0.020 269.0)",
+          "oklch(0.95 0.006 269.0)"
+        ]
+      },
+      "secondary-foreground": {
+        "role": "neutral",
+        "displayName": "Teks biru tua sekunder",
+        "canonical": "#15146e",
+        "tonalRamp": [
+          "oklch(0.15 0.035 271.7)",
+          "oklch(0.25 0.074 271.7)",
+          "oklch(0.35 0.106 271.7)",
+          "oklch(0.45 0.132 271.7)",
+          "oklch(0.55 0.147 271.7)",
+          "oklch(0.70 0.118 271.7)",
+          "oklch(0.85 0.074 271.7)",
+          "oklch(0.95 0.022 271.7)"
+        ]
+      },
+      "accent": {
+        "role": "neutral",
+        "displayName": "Aksen lembut",
+        "canonical": "oklch(0.90 0.04 269)",
+        "tonalRamp": [
+          "oklch(0.15 0.010 269.0)",
+          "oklch(0.25 0.020 269.0)",
+          "oklch(0.35 0.029 269.0)",
+          "oklch(0.45 0.036 269.0)",
+          "oklch(0.55 0.040 269.0)",
+          "oklch(0.70 0.032 269.0)",
+          "oklch(0.85 0.020 269.0)",
+          "oklch(0.95 0.006 269.0)"
+        ]
+      },
+      "accent-foreground": {
+        "role": "neutral",
+        "displayName": "Teks biru tua aksen",
+        "canonical": "#15146e",
+        "tonalRamp": [
+          "oklch(0.15 0.035 271.7)",
+          "oklch(0.25 0.074 271.7)",
+          "oklch(0.35 0.106 271.7)",
+          "oklch(0.45 0.132 271.7)",
+          "oklch(0.55 0.147 271.7)",
+          "oklch(0.70 0.118 271.7)",
+          "oklch(0.85 0.074 271.7)",
+          "oklch(0.95 0.022 271.7)"
+        ]
+      },
+      "popover": {
+        "role": "neutral",
+        "displayName": "Popover putih",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      },
+      "popover-foreground": {
+        "role": "neutral",
+        "displayName": "Teks popover",
+        "canonical": "#15146e",
+        "tonalRamp": [
+          "oklch(0.15 0.035 271.7)",
+          "oklch(0.25 0.074 271.7)",
+          "oklch(0.35 0.106 271.7)",
+          "oklch(0.45 0.132 271.7)",
+          "oklch(0.55 0.147 271.7)",
+          "oklch(0.70 0.118 271.7)",
+          "oklch(0.85 0.074 271.7)",
+          "oklch(0.95 0.022 271.7)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Kartu putih",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      },
+      "card-foreground": {
+        "role": "neutral",
+        "displayName": "Teks kartu",
+        "canonical": "#15146e",
+        "tonalRamp": [
+          "oklch(0.15 0.035 271.7)",
+          "oklch(0.25 0.074 271.7)",
+          "oklch(0.35 0.106 271.7)",
+          "oklch(0.45 0.132 271.7)",
+          "oklch(0.55 0.147 271.7)",
+          "oklch(0.70 0.118 271.7)",
+          "oklch(0.85 0.074 271.7)",
+          "oklch(0.95 0.022 271.7)"
+        ]
+      },
+      "destructive": {
+        "role": "neutral",
+        "displayName": "Merah destruktif",
+        "canonical": "oklch(0.58 0.22 26)",
+        "tonalRamp": [
+          "oklch(0.15 0.053 26.0)",
+          "oklch(0.25 0.110 26.0)",
+          "oklch(0.35 0.158 26.0)",
+          "oklch(0.45 0.198 26.0)",
+          "oklch(0.55 0.220 26.0)",
+          "oklch(0.70 0.176 26.0)",
+          "oklch(0.85 0.110 26.0)",
+          "oklch(0.95 0.033 26.0)"
+        ]
+      },
+      "destructive-foreground": {
+        "role": "neutral",
+        "displayName": "Putih di atas merah destruktif",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      },
+      "footer": {
+        "role": "neutral",
+        "displayName": "Biru tua pekat",
+        "canonical": "#0e0e70",
+        "tonalRamp": [
+          "oklch(0.15 0.038 269.0)",
+          "oklch(0.25 0.078 269.0)",
+          "oklch(0.35 0.113 269.0)",
+          "oklch(0.45 0.141 269.0)",
+          "oklch(0.55 0.157 269.0)",
+          "oklch(0.70 0.126 269.0)",
+          "oklch(0.85 0.078 269.0)",
+          "oklch(0.95 0.024 269.0)"
+        ]
+      },
+      "subtle": {
+        "role": "neutral",
+        "displayName": "Permukaan biru lembut",
+        "canonical": "oklch(0.90 0.04 269)",
+        "tonalRamp": [
+          "oklch(0.15 0.010 269.0)",
+          "oklch(0.25 0.020 269.0)",
+          "oklch(0.35 0.029 269.0)",
+          "oklch(0.45 0.036 269.0)",
+          "oklch(0.55 0.040 269.0)",
+          "oklch(0.70 0.032 269.0)",
+          "oklch(0.85 0.020 269.0)",
+          "oklch(0.95 0.006 269.0)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Garis tepi biru-abu",
+        "canonical": "oklch(0.82 0.045 269)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 269.0)",
+          "oklch(0.25 0.022 269.0)",
+          "oklch(0.35 0.032 269.0)",
+          "oklch(0.45 0.041 269.0)",
+          "oklch(0.55 0.045 269.0)",
+          "oklch(0.70 0.036 269.0)",
+          "oklch(0.85 0.022 269.0)",
+          "oklch(0.95 0.007 269.0)"
+        ]
+      },
+      "control-border": {
+        "role": "neutral",
+        "displayName": "Garis tepi kontrol biru tua",
+        "canonical": "oklch(0.55 0.06 281)",
+        "tonalRamp": [
+          "oklch(0.15 0.014 281.0)",
+          "oklch(0.25 0.030 281.0)",
+          "oklch(0.35 0.043 281.0)",
+          "oklch(0.45 0.054 281.0)",
+          "oklch(0.55 0.060 281.0)",
+          "oklch(0.70 0.048 281.0)",
+          "oklch(0.85 0.030 281.0)",
+          "oklch(0.95 0.009 281.0)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Fokus biru elektrik",
+        "canonical": "#160cf4",
+        "tonalRamp": [
+          "oklch(0.15 0.071 266.0)",
+          "oklch(0.25 0.149 266.0)",
+          "oklch(0.35 0.214 266.0)",
+          "oklch(0.45 0.268 266.0)",
+          "oklch(0.55 0.297 266.0)",
+          "oklch(0.70 0.238 266.0)",
+          "oklch(0.85 0.149 266.0)",
+          "oklch(0.95 0.045 266.0)"
+        ]
+      },
+      "ring": {
+        "role": "primary",
+        "displayName": "Cincin fokus biru elektrik",
+        "canonical": "#160cf4",
+        "tonalRamp": [
+          "oklch(0.15 0.071 266.0)",
+          "oklch(0.25 0.149 266.0)",
+          "oklch(0.35 0.214 266.0)",
+          "oklch(0.45 0.268 266.0)",
+          "oklch(0.55 0.297 266.0)",
+          "oklch(0.70 0.238 266.0)",
+          "oklch(0.85 0.149 266.0)",
+          "oklch(0.95 0.045 266.0)"
+        ]
+      },
+      "ring-offset": {
+        "role": "primary",
+        "displayName": "Offset cincin putih",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.000 0.0)",
+          "oklch(0.25 0.000 0.0)",
+          "oklch(0.35 0.000 0.0)",
+          "oklch(0.45 0.000 0.0)",
+          "oklch(0.55 0.000 0.0)",
+          "oklch(0.70 0.000 0.0)",
+          "oklch(0.85 0.000 0.0)",
+          "oklch(0.95 0.000 0.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Judul halaman besar; 36px pada sm dan 30px pada ukuran dasar seluler."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Judul halaman dan bagian berukuran 30px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Judul bagian dan rekaman berukuran 20px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Teks pembaca dan penjelasan berbobot 400."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Kontrol formulir, filter, metadata, dan teks pendukung."
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu-md",
+        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "purpose": "Tailwind shadow-md pada konten utama dropdown menu."
+      },
+      {
+        "name": "menu-sheet-lg",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Tailwind shadow-lg pada sheet navigasi dan sub-menu."
+      },
+      {
+        "name": "tab-default-sm",
+        "value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        "purpose": "Tailwind shadow-sm pada tab aktif di varian default; varian garis tetap datar."
+      }
+    ],
+    "motion": [
+      {
+        "name": "sheet-open",
+        "value": "500ms ease-in-out",
+        "purpose": "Transisi pembukaan sheet Radix; dinonaktifkan pada prefers-reduced-motion."
+      },
+      {
+        "name": "sheet-close",
+        "value": "300ms ease-in-out",
+        "purpose": "Transisi penutupan sheet Radix; dinonaktifkan pada prefers-reduced-motion."
+      },
+      {
+        "name": "control-colors",
+        "value": "150ms",
+        "purpose": "Durasi transition-colors pada tombol."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem / 640px"
+      },
+      {
+        "name": "md",
+        "value": "48rem / 768px"
+      },
+      {
+        "name": "lg",
+        "value": "64rem / 1024px"
+      },
+      {
+        "name": "xl",
+        "value": "80rem / 1280px"
+      }
+    ],
+    "responsiveGuidance": {
+      "pageContainers": "Shell bersama max-width 80rem; kebanyakan halaman publik memakai max-width 72rem; prosa dibatasi sekitar 60–72ch.",
+      "gutters": "1.25rem pada ukuran dasar; 2rem mulai breakpoint sm.",
+      "navigation": "Navigasi penuh mulai xl; viewport lebih kecil memakai Radix Sheet dengan tautan yang tersusun vertikal.",
+      "data": "Pertahankan struktur tabel semantik dan tempatkan tabel lebar dalam region bernama dengan overflow-x-auto."
+    },
+    "accessibilityGuidance": {
+      "controls": "Gunakan tinggi minimum 44px untuk tombol, tautan yang berfungsi sebagai kontrol, dan kolom formulir.",
+      "labels": "Setiap input, select, textarea, dan file input memiliki label terlihat atau nama aksesibel yang setara.",
+      "focus": "Gunakan outline fokus 2px dengan offset dan warna fokus bersama; pertahankan fokus di dialog dan pada permukaan footer.",
+      "navigation": "Pertahankan tautan native, perilaku keyboard Radix, aria-current, navigasi sheet berlabel, dan satu landmark main per halaman.",
+      "text": "Kontrol root memperbesar teks menjadi 125% dan mengaktifkan palet semantik berkontras tinggi.",
+      "motion": "Nonaktifkan animasi masuk/keluar sheet dan dropdown pada prefers-reduced-motion."
+    }
+  },
+  "components": [
+    {
+      "name": "Tombol utama",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Tindakan utama dengan target sentuh minimum 44px.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">Terapkan</button>",
+      "css": ".ds-button-primary{display:inline-flex;min-height:44px;align-items:center;justify-content:center;border:1px solid transparent;border-radius:var(--radius-control);padding:.5rem 1rem;background:var(--color-primary);color:var(--color-on-primary);font:400 .875rem/1.25 var(--font-sans);transition:background-color 150ms ease}.ds-button-primary:hover{background:var(--color-primary-hover)}.ds-button-primary:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-button-primary:active{background:var(--color-primary-hover)}.ds-button-primary:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Tombol sekunder",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Tindakan pendamping di atas permukaan putih.",
+      "html": "<button class=\"ds-button-secondary\" type=\"button\">Atur ulang</button>",
+      "css": ".ds-button-secondary{display:inline-flex;min-height:44px;align-items:center;justify-content:center;border:1px solid var(--color-control-border);border-radius:var(--radius-control);padding:.5rem 1rem;background:var(--color-surface);color:var(--color-foreground);font:400 .875rem/1.25 var(--font-sans);transition:background-color 150ms ease}.ds-button-secondary:hover{background:var(--color-subtle)}.ds-button-secondary:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-button-secondary:active{background:var(--color-subtle)}.ds-button-secondary:disabled{opacity:.5;pointer-events:none}"
+    },
+    {
+      "name": "Kolom isian",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Kolom teks berlabel dengan tinggi minimum 44px.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Nomor peraturan</span><input class=\"ds-input\" type=\"text\" placeholder=\"Contoh: 1/2023\"></label>",
+      "css": ".ds-field{display:grid;gap:.5rem;font:400 .875rem/1.5 var(--font-sans);color:var(--color-foreground)}.ds-input{width:100%;min-height:44px;border:1px solid var(--color-control-border);border-radius:var(--radius-control);padding:.5rem .75rem;background:var(--color-surface);color:var(--color-foreground);font:400 1rem/1.5 var(--font-sans)}.ds-input::placeholder{color:var(--color-muted)}.ds-input:hover{border-color:var(--color-foreground)}.ds-input:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-input:active{border-color:var(--color-focus)}"
+    },
+    {
+      "name": "Navigasi utama",
+      "kind": "nav",
+      "description": "Merek, tujuan utama, dan pemilih tujuan sekunder.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"Navigasi utama\"><a class=\"ds-brand\" href=\"#/\">Pusat Informasi Pidana</a><a class=\"ds-nav-link\" href=\"#/peraturan\" aria-current=\"page\">Peraturan</a><button class=\"ds-nav-more\" type=\"button\" aria-expanded=\"false\">Lainnya</button></nav>",
+      "css": ".ds-navigation{display:flex;min-height:44px;align-items:center;gap:1.25rem;color:var(--color-foreground);font:400 .875rem/1.5 var(--font-sans)}.ds-brand{margin-inline-end:auto;color:var(--color-foreground);font-size:1.125rem;font-weight:500;text-decoration:none}.ds-nav-link,.ds-nav-more{display:inline-flex;min-height:44px;align-items:center;color:inherit;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px}.ds-nav-link:hover,.ds-nav-more:hover{color:var(--color-primary);text-decoration-color:currentColor}.ds-nav-link:focus-visible,.ds-nav-more:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-nav-link:active,.ds-nav-more:active{color:var(--color-primary-hover)}.ds-nav-more{border:0;background:transparent;font:inherit;cursor:pointer}"
+    },
+    {
+      "name": "Lencana status",
+      "kind": "chip",
+      "description": "Label ringkas untuk status draft, demo, atau verifikasi.",
+      "html": "<span class=\"ds-status-chip\">Perlu verifikasi</span>",
+      "css": ".ds-status-chip{display:inline-flex;min-height:24px;align-items:center;border:1px solid var(--color-border);border-radius:9999px;padding:.25rem .75rem;color:var(--color-muted);font:500 .75rem/1.25 var(--font-sans)}"
+    },
+    {
+      "name": "Panel baca",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Panel konten berbingkai; catatan memakai latar subtle.",
+      "html": "<article class=\"ds-panel\"><h2 class=\"ds-panel-title\">Identitas dan rujukan</h2><p class=\"ds-panel-copy\">Informasi metadata peraturan.</p></article>",
+      "css": ".ds-panel{border:1px solid var(--color-border);border-radius:var(--radius-panel);padding:1.25rem;background:var(--color-surface);color:var(--color-foreground)}.ds-panel-title{margin:0;font:500 1.25rem/1.5 var(--font-heading)}.ds-panel-copy{max-width:70ch;margin:.75rem 0 0;color:var(--color-muted);font:400 .875rem/1.5 var(--font-sans)}"
+    },
+    {
+      "name": "Tab pembaca",
+      "kind": "custom",
+      "description": "Tab konteks dengan relasi panel dan fokus keyboard.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Informasi terkait Pasal 1\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\" aria-controls=\"ds-panel\">Penjelasan</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\" aria-controls=\"ds-panel\">Riwayat</button></div><div class=\"ds-tab-panel\" id=\"ds-panel\" role=\"tabpanel\">Catatan contoh.</div>",
+      "css": ".ds-tabs{display:flex;flex-wrap:wrap;gap:.25rem;border-bottom:1px solid var(--color-border)}.ds-tab{position:relative;min-height:44px;border:0;border-bottom:2px solid transparent;padding:.5rem .75rem;background:transparent;color:var(--color-muted);font:400 .875rem/1.5 var(--font-sans);cursor:pointer}.ds-tab[aria-selected=\"true\"]{border-bottom-color:var(--color-primary);color:var(--color-primary);font-weight:500}.ds-tab:hover{color:var(--color-foreground)}.ds-tab:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-tab:active{color:var(--color-primary-hover)}.ds-tab-panel{min-height:5rem;padding:1rem 0;color:var(--color-foreground);font:400 .875rem/1.5 var(--font-sans)}"
+    },
+    {
+      "name": "Tabel data",
+      "kind": "custom",
+      "description": "Tabel semantik yang tetap dapat digeser pada viewport sempit.",
+      "html": "<div class=\"ds-table-scroll\" role=\"region\" aria-label=\"Tabel data; geser mendatar bila diperlukan\" tabindex=\"0\"><table class=\"ds-table\"><caption>Entri simulasi menurut tahun</caption><thead><tr><th scope=\"col\">Tahun</th><th scope=\"col\">Kategori</th></tr></thead><tbody><tr><td>2025</td><td>Contoh sintetis</td></tr></tbody></table></div>",
+      "css": ".ds-table-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--color-border);border-radius:var(--radius-panel);background:var(--color-surface)}.ds-table-scroll:hover{border-color:var(--color-control-border)}.ds-table-scroll:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-table-scroll:active{border-color:var(--color-focus)}.ds-table{width:100%;border-collapse:collapse;color:var(--color-foreground);font:400 .875rem/1.5 var(--font-sans)}.ds-table caption{padding:.75rem;text-align:start;color:var(--color-muted)}.ds-table th,.ds-table td{padding:.5rem .75rem;border-bottom:1px solid var(--color-border);text-align:start;white-space:nowrap}.ds-table th{font-weight:500}"
+    },
+    {
+      "name": "Navigasi lembar seluler",
+      "kind": "custom",
+      "description": "Navigasi kompak untuk ukuran di bawah xl; pola konten memakai Dialog/Sheet Radix.",
+      "html": "<aside class=\"ds-mobile-sheet\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"ds-sheet-title\"><h2 id=\"ds-sheet-title\">Navigasi</h2><a class=\"ds-sheet-link\" href=\"#/peraturan\">Peraturan</a><a class=\"ds-sheet-link\" href=\"#/artikel\">Artikel</a></aside>",
+      "css": ".ds-mobile-sheet{position:fixed;inset-block:0;inset-inline-end:0;width:min(28rem,100%);overflow-y:auto;border-inline-start:1px solid var(--color-border);padding:1.5rem;background:var(--color-background);color:var(--color-foreground);box-shadow:0 10px 15px -3px rgb(0 0 0 / .1),0 4px 6px -4px rgb(0 0 0 / .1);font:400 .875rem/1.5 var(--font-sans)}.ds-mobile-sheet h2{font:500 1.125rem/1.5 var(--font-heading)}.ds-sheet-link{display:flex;min-height:44px;align-items:center;color:inherit;text-decoration:underline;text-underline-offset:4px}.ds-sheet-link:hover{color:var(--color-primary)}.ds-sheet-link:focus-visible{outline:2px solid var(--color-focus);outline-offset:2px}.ds-sheet-link:active{color:var(--color-primary-hover)}@media(prefers-reduced-motion:reduce){.ds-mobile-sheet{animation:none;transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Fasad Arsip Romawi",
+    "overview": "Arah Beranda yang disetujui memberi prototipe referensi hukum ini tanda arsitektural yang tenang: fasad Romawi terbuka berukuran besar, digambar dengan bentuk piksel yang lebar dan renggang, tanpa teks di dalam ilustrasi. Bangunan boleh memakai aksen kuning secara terbatas; antarmuka bersama tetap berlandaskan biru pucat, biru elektrik, putih, dan biru tua.\n\nHalaman bersama menerjemahkan arah itu menjadi sistem editorial yang tertahan. Manrope, kanvas biru pucat, hierarki dokumen yang jelas, dan provenans yang terlihat menjaga keterbacaan prototipe informasi publik. Tata letak mengutamakan navigasi langsung dan rekaman yang mudah dibaca; garis tepi dan perbedaan rona menandai kelompok konten.",
+    "keyCharacteristics": [
+      "Latar halaman biru pucat, permukaan baca putih, dan teks biru tua.",
+      "Aksi, tautan, dan indikator fokus biru elektrik.",
+      "Manrope Variable berbobot 400 dan 500; bobot judul dibatasi pada 500.",
+      "Fasad Arsip Romawi adalah arah ilustrasi Beranda, bukan pola latar berulang.",
+      "Label yang jelas membedakan contoh, rekaman sintetis, dan informasi hukum yang belum diverifikasi."
+    ],
+    "rules": [
+      {
+        "name": "The Pale Ground Rule",
+        "body": "Jaga agar warna aksi biru tetap berbeda dari kanvas biru pucat dan teks biru tua. Sisihkan aksen kuning untuk karya fasad yang disetujui, bukan sebagai warna aksi antarmuka kedua.",
+        "section": "colors"
+      },
+      {
+        "name": "The 500 Ceiling Rule",
+        "body": "Pertahankan bobot judul pada 500. Token utilitas bersama `font-semibold` dan `font-bold` sengaja dipetakan ke 500, sehingga hierarki dibentuk oleh ukuran, tinggi baris, dan jarak, bukan bobot huruf yang lebih tebal.",
+        "section": "typography"
+      },
+      {
+        "name": "The Reader’s Measure Rule",
+        "body": "Jaga penjelasan panjang dan prosa konteks hukum di sekitar 70ch; lebarkan hanya untuk rekaman terstruktur, tabel, dan tata letak navigasi.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "Do gunakan variabel warna semantik bersama dan Manrope Variable; hindari palet khusus halaman atau ketergantungan font dari jaringan.",
+      "Do pertahankan tinggi minimum kontrol interaktif 44px, label terlihat, dan fokus keyboard.",
+      "Do gunakan mode kontras tinggi dan kontrol ukuran teks root sebagaimana dirancang; pertahankan warna semantik saat pengaturan berubah.",
+      "Do tampilkan status sampel, sintetis, dan hukum belum terverifikasi secara jelas saat pengguna membaca atau menerbitkan rekaman.",
+      "Do gunakan karya Fasad Arsip Romawi hanya sebagai identitas Beranda yang disetujui; simpan komposisinya di brief permukaan Beranda."
+    ],
+    "donts": [
+      "Don't naikkan bobot judul di atas 500 atau gunakan font display terpisah.",
+      "Don't gunakan aksen kuning fasad sebagai warna aksi umum.",
+      "Don't perlakukan metadata demo, anotasi, struktur sampel, atau status simulasi sebagai konten hukum terverifikasi.",
+      "Don't ganti sheet navigasi seluler atau region geser tabel dengan konten horizontal yang terpotong.",
+      "Don't buat skala bayangan atau radius kedua saat garis tepi bersama, radius kontrol 6px, dan radius panel 12px sudah membatasi permukaan."
+    ]
+  }
+}

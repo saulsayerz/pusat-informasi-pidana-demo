@@ -1,0 +1,1943 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-15T13:28:17.366Z",
+  "comp": ".impeccable/mocks/beranda/b-fasad-arsip-romawi-v2-desktop.png",
+  "warnings": [
+    "region search-field: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region hero-architecture: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)",
+    "region footer-ground: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)",
+    "region footer-skyline: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [
+    "B0",
+    "C0",
+    "B1",
+    "C1",
+    "D1",
+    "E1",
+    "F1",
+    "G1",
+    "H1",
+    "I1"
+  ],
+  "compSize": {
+    "width": 1440,
+    "height": 2024
+  },
+  "aspect": 0.7115,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#e4e9f8",
+      "coverage": 0.7427
+    },
+    {
+      "hex": "#090976",
+      "coverage": 0.1683
+    },
+    {
+      "hex": "#3239c7",
+      "coverage": 0.0489
+    },
+    {
+      "hex": "#929cf6",
+      "coverage": 0.022
+    },
+    {
+      "hex": "#737df3",
+      "coverage": 0.0182
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0333,
+      "strength": 0.378
+    },
+    {
+      "y": 0.1167,
+      "strength": 0.5124
+    },
+    {
+      "y": 0.1444,
+      "strength": 0.5014
+    },
+    {
+      "y": 0.1722,
+      "strength": 0.3095
+    },
+    {
+      "y": 0.2278,
+      "strength": 0.2542
+    },
+    {
+      "y": 0.25,
+      "strength": 0.2246
+    },
+    {
+      "y": 0.5111,
+      "strength": 0.2001
+    },
+    {
+      "y": 0.55,
+      "strength": 0.2068
+    },
+    {
+      "y": 0.8111,
+      "strength": 1
+    },
+    {
+      "y": 0.8444,
+      "strength": 0.3893
+    },
+    {
+      "y": 0.8667,
+      "strength": 0.3142
+    },
+    {
+      "y": 0.9611,
+      "strength": 0.3932
+    },
+    {
+      "y": 0.9944,
+      "strength": 0.5793
+    }
+  ],
+  "regions": [
+    {
+      "id": "brand-name",
+      "kind": "text",
+      "note": "Dark blue Pusat Informasi Pidana wordmark at the top left.",
+      "grid": null,
+      "box": {
+        "x": 0.0583,
+        "y": 0.0212,
+        "w": 0.2813,
+        "h": 0.0193
+      },
+      "px": {
+        "x": 84,
+        "y": 43,
+        "w": 405,
+        "h": 39
+      },
+      "aspect": 10.3846,
+      "palette": [
+        {
+          "hex": "#e2e9f8",
+          "coverage": 0.7466
+        },
+        {
+          "hex": "#1c1c7c",
+          "coverage": 0.0924
+        },
+        {
+          "hex": "#5e5ea5",
+          "coverage": 0.0704
+        },
+        {
+          "hex": "#a6a9d8",
+          "coverage": 0.0513
+        },
+        {
+          "hex": "#bdc3e3",
+          "coverage": 0.0394
+        }
+      ],
+      "detail": {
+        "energy": 88.6449
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 18,
+          "capHeightPx": 28.6,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6303,
+          "advTall": 0.5777,
+          "advX": 0.6303,
+          "gap": 0.105,
+          "xRatio": 0.7471,
+          "stemW": 0.113,
+          "contrast": 0.9974,
+          "serif": null,
+          "densTall": 0.3644,
+          "densX": 0.434,
+          "weight": 0.3644
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "nav-peraturan",
+      "kind": "text",
+      "note": "Peraturan navigation link in the top right row.",
+      "grid": null,
+      "box": {
+        "x": 0.4958,
+        "y": 0.0222,
+        "w": 0.0757,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 714,
+        "y": 45,
+        "w": 109,
+        "h": 29
+      },
+      "aspect": 3.7586,
+      "palette": [
+        {
+          "hex": "#e3e9f8",
+          "coverage": 0.7376
+        },
+        {
+          "hex": "#4646aa",
+          "coverage": 0.1243
+        },
+        {
+          "hex": "#6a6abb",
+          "coverage": 0.0608
+        },
+        {
+          "hex": "#8b8dcf",
+          "coverage": 0.0414
+        },
+        {
+          "hex": "#afb2e2",
+          "coverage": 0.0359
+        }
+      ],
+      "detail": {
+        "energy": 31.852
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 18.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 1.052,
+          "advTall": 1.4836,
+          "advX": 0.6744,
+          "gap": 0.0674,
+          "xRatio": 0.7762,
+          "stemW": 0.1538,
+          "contrast": 0.974,
+          "serif": null,
+          "densTall": 0.4642,
+          "densX": 0.489,
+          "weight": 0.4642
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "nav-data-pidana",
+      "kind": "text",
+      "note": "Data Pidana navigation link in the top row.",
+      "grid": null,
+      "box": {
+        "x": 0.5965,
+        "y": 0.0222,
+        "w": 0.0965,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 859,
+        "y": 45,
+        "w": 139,
+        "h": 29
+      },
+      "aspect": 4.7931,
+      "palette": [
+        {
+          "hex": "#e2e9f8",
+          "coverage": 0.7361
+        },
+        {
+          "hex": "#4949ab",
+          "coverage": 0.1086
+        },
+        {
+          "hex": "#6d6cba",
+          "coverage": 0.0599
+        },
+        {
+          "hex": "#bfc1e7",
+          "coverage": 0.0532
+        },
+        {
+          "hex": "#282394",
+          "coverage": 0.0421
+        }
+      ],
+      "detail": {
+        "energy": 40.7921
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 6,
+          "capHeightPx": 18.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7143,
+          "advTall": 0.7143,
+          "advX": 0.9973,
+          "gap": 0.0809,
+          "xRatio": 0.7745,
+          "stemW": 0.1597,
+          "contrast": 1.0153,
+          "serif": null,
+          "densTall": 0.4726,
+          "densX": 0.5707,
+          "weight": 0.4726
+        },
+        "widthClass": "wide",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "nav-peta-relevansi",
+      "kind": "text",
+      "note": "Peta Relevansi navigation link in the top row.",
+      "grid": null,
+      "box": {
+        "x": 0.7153,
+        "y": 0.0222,
+        "w": 0.109,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 1030,
+        "y": 45,
+        "w": 157,
+        "h": 29
+      },
+      "aspect": 5.4138,
+      "palette": [
+        {
+          "hex": "#e4e9f8",
+          "coverage": 0.6837
+        },
+        {
+          "hex": "#4c4eac",
+          "coverage": 0.1231
+        },
+        {
+          "hex": "#7c7ec7",
+          "coverage": 0.0814
+        },
+        {
+          "hex": "#b9bde6",
+          "coverage": 0.0606
+        },
+        {
+          "hex": "#2c2a9e",
+          "coverage": 0.0511
+        }
+      ],
+      "detail": {
+        "energy": 46.3605
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 18.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6757,
+          "advTall": 0.4189,
+          "advX": 0.6892,
+          "gap": 0.0541,
+          "xRatio": 0.7753,
+          "stemW": 0.1633,
+          "contrast": 1.019,
+          "serif": null,
+          "densTall": 0.7055,
+          "densX": 0.5506,
+          "weight": 0.7055
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "nav-panduan-demo",
+      "kind": "text",
+      "note": "Panduan Demo navigation link at the far right.",
+      "grid": null,
+      "box": {
+        "x": 0.85,
+        "y": 0.0222,
+        "w": 0.1069,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 1224,
+        "y": 45,
+        "w": 154,
+        "h": 29
+      },
+      "aspect": 5.3103,
+      "palette": [
+        {
+          "hex": "#e1eaf8",
+          "coverage": 0.714
+        },
+        {
+          "hex": "#403fa6",
+          "coverage": 0.1262
+        },
+        {
+          "hex": "#bcbee6",
+          "coverage": 0.0592
+        },
+        {
+          "hex": "#676aba",
+          "coverage": 0.0513
+        },
+        {
+          "hex": "#9598d4",
+          "coverage": 0.0493
+        }
+      ],
+      "detail": {
+        "energy": 41.9768
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 18.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7044,
+          "advTall": 0.7857,
+          "advX": 0.6638,
+          "gap": 0.0813,
+          "xRatio": 0.7753,
+          "stemW": 0.1552,
+          "contrast": 0.9622,
+          "serif": null,
+          "densTall": 0.4877,
+          "densX": 0.4934,
+          "weight": 0.4877
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "hero-title",
+      "kind": "text",
+      "note": "Large centered headline reading Temukan peraturan pidana.",
+      "grid": null,
+      "box": {
+        "x": 0.1347,
+        "y": 0.1072,
+        "w": 0.7319,
+        "h": 0.0375
+      },
+      "px": {
+        "x": 194,
+        "y": 217,
+        "w": 1054,
+        "h": 76
+      },
+      "aspect": 13.8684,
+      "palette": [
+        {
+          "hex": "#e2e7f8",
+          "coverage": 0.7174
+        },
+        {
+          "hex": "#0c0a64",
+          "coverage": 0.1842
+        },
+        {
+          "hex": "#a3a4d0",
+          "coverage": 0.0331
+        },
+        {
+          "hex": "#353481",
+          "coverage": 0.033
+        },
+        {
+          "hex": "#6161a2",
+          "coverage": 0.0323
+        }
+      ],
+      "detail": {
+        "energy": 130.604
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 22,
+          "capHeightPx": 63.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6166,
+          "advTall": 0.5613,
+          "advX": 0.6324,
+          "gap": 0.1107,
+          "xRatio": 0.7215,
+          "stemW": 0.1327,
+          "contrast": 1.0694,
+          "serif": 0.9924,
+          "densTall": 0.4169,
+          "densX": 0.4728,
+          "weight": 0.4169
+        },
+        "widthClass": "normal",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "DM Sans",
+          "weight": 400,
+          "fontSizePx": 89,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 22,
+            "capHeightPx": 63,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.6187,
+            "advTall": 0.5156,
+            "advX": 0.6266,
+            "gap": 0.1586,
+            "xRatio": 0.7223,
+            "stemW": 0.1315,
+            "contrast": 1.1069,
+            "serif": 0.9948,
+            "densTall": 0.4156,
+            "densX": 0.4787,
+            "weight": 0.4156
+          },
+          "stamp": "eb6b6e46f321"
+        }
+      }
+    },
+    {
+      "id": "hero-description",
+      "kind": "text",
+      "note": "Centered sentence describing the tender demo below the headline.",
+      "grid": null,
+      "box": {
+        "x": 0.1771,
+        "y": 0.1591,
+        "w": 0.6472,
+        "h": 0.0198
+      },
+      "px": {
+        "x": 255,
+        "y": 322,
+        "w": 932,
+        "h": 40
+      },
+      "aspect": 23.3,
+      "palette": [
+        {
+          "hex": "#e4eaf8",
+          "coverage": 0.7953
+        },
+        {
+          "hex": "#3a3c8b",
+          "coverage": 0.0661
+        },
+        {
+          "hex": "#181876",
+          "coverage": 0.0608
+        },
+        {
+          "hex": "#9fa1d2",
+          "coverage": 0.0396
+        },
+        {
+          "hex": "#7072b3",
+          "coverage": 0.0382
+        }
+      ],
+      "detail": {
+        "energy": 68.573
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 41,
+          "capHeightPx": 25.1,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6379,
+          "advTall": 0.6778,
+          "advX": 0.6379,
+          "gap": 0.1196,
+          "xRatio": 0.7217,
+          "stemW": 0.1191,
+          "contrast": 0.9738,
+          "serif": 0.4175,
+          "densTall": 0.3898,
+          "densX": 0.4193,
+          "weight": 0.3898
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "search-label",
+      "kind": "text",
+      "note": "Left-aligned Cari peraturan label immediately above the search control.",
+      "grid": null,
+      "box": {
+        "x": 0.1597,
+        "y": 0.1947,
+        "w": 0.1458,
+        "h": 0.0188
+      },
+      "px": {
+        "x": 230,
+        "y": 394,
+        "w": 210,
+        "h": 38
+      },
+      "aspect": 5.5263,
+      "palette": [
+        {
+          "hex": "#e2e9f8",
+          "coverage": 0.7656
+        },
+        {
+          "hex": "#131376",
+          "coverage": 0.0842
+        },
+        {
+          "hex": "#bbbee3",
+          "coverage": 0.0603
+        },
+        {
+          "hex": "#5d5da7",
+          "coverage": 0.0455
+        },
+        {
+          "hex": "#878ac4",
+          "coverage": 0.0444
+        }
+      ],
+      "detail": {
+        "energy": 50.6308
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 10,
+          "capHeightPx": 24.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6518,
+          "advTall": 0.4889,
+          "advX": 0.6722,
+          "gap": 0.1222,
+          "xRatio": 0.7676,
+          "stemW": 0.128,
+          "contrast": 1.0733,
+          "serif": 0.8297,
+          "densTall": 0.3859,
+          "densX": 0.4472,
+          "weight": 0.3859
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "search-field",
+      "kind": "control",
+      "note": "Wide pale search input with thin lavender outline and rounded ends.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.1618,
+        "y": 0.2204,
+        "w": 0.6764,
+        "h": 0.0489
+      },
+      "px": {
+        "x": 233,
+        "y": 446,
+        "w": 974,
+        "h": 99
+      },
+      "aspect": 9.8384,
+      "palette": [
+        {
+          "hex": "#eaf1f8",
+          "coverage": 0.8111
+        },
+        {
+          "hex": "#0a09f8",
+          "coverage": 0.1111
+        },
+        {
+          "hex": "#c9d3f1",
+          "coverage": 0.0543
+        },
+        {
+          "hex": "#9b9bb9",
+          "coverage": 0.0123
+        },
+        {
+          "hex": "#4c4a7a",
+          "coverage": 0.0112
+        }
+      ],
+      "detail": {
+        "energy": 27.6903
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "search-icon",
+      "kind": "control",
+      "note": "Blue magnifying glass icon at the left inside the search control.",
+      "grid": null,
+      "box": {
+        "x": 0.1896,
+        "y": 0.2357,
+        "w": 0.0257,
+        "h": 0.0183
+      },
+      "px": {
+        "x": 273,
+        "y": 477,
+        "w": 37,
+        "h": 37
+      },
+      "aspect": 1,
+      "palette": [
+        {
+          "hex": "#edf1f8",
+          "coverage": 0.725
+        },
+        {
+          "hex": "#1e1ca1",
+          "coverage": 0.1375
+        },
+        {
+          "hex": "#8e8bd5",
+          "coverage": 0.0625
+        },
+        {
+          "hex": "#6568c3",
+          "coverage": 0.0375
+        },
+        {
+          "hex": "#cdcdf0",
+          "coverage": 0.0375
+        }
+      ],
+      "detail": {
+        "energy": 11.8986
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "search-placeholder",
+      "kind": "text",
+      "note": "Placeholder asking for a regulation name, number, or topic.",
+      "grid": null,
+      "box": {
+        "x": 0.2535,
+        "y": 0.2362,
+        "w": 0.3299,
+        "h": 0.0173
+      },
+      "px": {
+        "x": 365,
+        "y": 478,
+        "w": 475,
+        "h": 35
+      },
+      "aspect": 13.5714,
+      "palette": [
+        {
+          "hex": "#edf0f7",
+          "coverage": 0.7651
+        },
+        {
+          "hex": "#4a4979",
+          "coverage": 0.0741
+        },
+        {
+          "hex": "#bebfd3",
+          "coverage": 0.0598
+        },
+        {
+          "hex": "#9a99b9",
+          "coverage": 0.0556
+        },
+        {
+          "hex": "#6a6a90",
+          "coverage": 0.0455
+        }
+      ],
+      "detail": {
+        "energy": 71.3638
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 23,
+          "capHeightPx": 22.6,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.642,
+          "advTall": 0.5755,
+          "advX": 0.653,
+          "gap": 0.0885,
+          "xRatio": 0.7694,
+          "stemW": 0.1354,
+          "contrast": 1.0349,
+          "serif": 0.7948,
+          "densTall": 0.4125,
+          "densX": 0.4689,
+          "weight": 0.4125
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "search-button",
+      "kind": "control",
+      "note": "Electric blue rounded submit button at the right of the search field.",
+      "grid": null,
+      "box": {
+        "x": 0.7194,
+        "y": 0.2268,
+        "w": 0.1111,
+        "h": 0.0375
+      },
+      "px": {
+        "x": 1036,
+        "y": 459,
+        "w": 160,
+        "h": 76
+      },
+      "aspect": 2.1053,
+      "palette": [
+        {
+          "hex": "#0908f8",
+          "coverage": 0.8404
+        },
+        {
+          "hex": "#f2f5f8",
+          "coverage": 0.0903
+        },
+        {
+          "hex": "#9899f8",
+          "coverage": 0.0412
+        },
+        {
+          "hex": "#cacff8",
+          "coverage": 0.0195
+        },
+        {
+          "hex": "#413ff8",
+          "coverage": 0.0087
+        }
+      ],
+      "detail": {
+        "energy": 16.3894
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "search-button-label",
+      "kind": "text",
+      "note": "White Cari label centered inside the electric blue submit button.",
+      "grid": null,
+      "box": {
+        "x": 0.7528,
+        "y": 0.2372,
+        "w": 0.0444,
+        "h": 0.0148
+      },
+      "px": {
+        "x": 1084,
+        "y": 480,
+        "w": 64,
+        "h": 30
+      },
+      "aspect": 2.1333,
+      "palette": [
+        {
+          "hex": "#0c0bf8",
+          "coverage": 0.7895
+        },
+        {
+          "hex": "#edf1f8",
+          "coverage": 0.067
+        },
+        {
+          "hex": "#aea9f8",
+          "coverage": 0.0622
+        },
+        {
+          "hex": "#8380f8",
+          "coverage": 0.0478
+        },
+        {
+          "hex": "#433ff8",
+          "coverage": 0.0335
+        }
+      ],
+      "detail": {
+        "energy": 18.3409
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 4,
+          "capHeightPx": 21.8,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5163,
+          "advTall": 0.5049,
+          "advX": 0.5163,
+          "gap": 0.0918,
+          "xRatio": 0.7317,
+          "stemW": 0.1412,
+          "contrast": 0.9534,
+          "serif": null,
+          "densTall": 0.5475,
+          "densX": 0.5011,
+          "weight": 0.5475
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "shortcut-kuhp",
+      "kind": "text",
+      "note": "Underlined blue KUHP quick-start link centered below search.",
+      "grid": null,
+      "box": {
+        "x": 0.4118,
+        "y": 0.2846,
+        "w": 0.0535,
+        "h": 0.0168
+      },
+      "px": {
+        "x": 593,
+        "y": 576,
+        "w": 77,
+        "h": 34
+      },
+      "aspect": 2.2647,
+      "palette": [
+        {
+          "hex": "#e9ecf8",
+          "coverage": 0.6598
+        },
+        {
+          "hex": "#1916f7",
+          "coverage": 0.1856
+        },
+        {
+          "hex": "#bfc1f8",
+          "coverage": 0.055
+        },
+        {
+          "hex": "#7f82f8",
+          "coverage": 0.0515
+        },
+        {
+          "hex": "#3f3df8",
+          "coverage": 0.0481
+        }
+      ],
+      "detail": {
+        "energy": 29.9045
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 4,
+          "capHeightPx": 22.1,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7351,
+          "advTall": 0.7351,
+          "advX": null,
+          "gap": 0.1357,
+          "xRatio": 0.5779,
+          "stemW": 0.1417,
+          "contrast": 1.0035,
+          "serif": 0.7082,
+          "densTall": 0.4077,
+          "densX": null,
+          "weight": 0.4077
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "shortcut-divider",
+      "kind": "control",
+      "note": "Thin blue vertical separator between the two quick-start links.",
+      "grid": null,
+      "box": {
+        "x": 0.4938,
+        "y": 0.2846,
+        "w": 0.0056,
+        "h": 0.0158
+      },
+      "px": {
+        "x": 711,
+        "y": 576,
+        "w": 8,
+        "h": 32
+      },
+      "aspect": 0.25,
+      "palette": [
+        {
+          "hex": "#e8e9f8",
+          "coverage": 0.3939
+        },
+        {
+          "hex": "#c5c6f8",
+          "coverage": 0.303
+        },
+        {
+          "hex": "#5d60f8",
+          "coverage": 0.303
+        }
+      ],
+      "detail": {
+        "energy": 3.2526
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "shortcut-kuhap",
+      "kind": "text",
+      "note": "Underlined blue KUHAP quick-start link centered below search.",
+      "grid": null,
+      "box": {
+        "x": 0.5285,
+        "y": 0.2846,
+        "w": 0.0681,
+        "h": 0.0168
+      },
+      "px": {
+        "x": 761,
+        "y": 576,
+        "w": 98,
+        "h": 34
+      },
+      "aspect": 2.8824,
+      "palette": [
+        {
+          "hex": "#ebeef8",
+          "coverage": 0.5699
+        },
+        {
+          "hex": "#1919f8",
+          "coverage": 0.1836
+        },
+        {
+          "hex": "#d2d3f8",
+          "coverage": 0.126
+        },
+        {
+          "hex": "#9e9ff8",
+          "coverage": 0.0795
+        },
+        {
+          "hex": "#7f7ff8",
+          "coverage": 0.0411
+        }
+      ],
+      "detail": {
+        "energy": 36.7894
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 21.8,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7561,
+          "advTall": 0.7561,
+          "advX": null,
+          "gap": 0.1375,
+          "xRatio": 0.5975,
+          "stemW": 0.1443,
+          "contrast": 0.9785,
+          "serif": 0.7124,
+          "densTall": 0.4145,
+          "densX": null,
+          "weight": 0.4145
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "hero-architecture",
+      "kind": "plate",
+      "note": "Large illustration of a Roman archive facade made from sparse blue, white, and limited yellow square pixels, fading toward the left and bottom before the footer overlays its lower edge.",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.1736,
+        "y": 0.2421,
+        "w": 0.8264,
+        "h": 0.5682
+      },
+      "px": {
+        "x": 250,
+        "y": 490,
+        "w": 1190,
+        "h": 1150
+      },
+      "aspect": 1.0348,
+      "palette": [
+        {
+          "hex": "#e7e9f8",
+          "coverage": 0.814
+        },
+        {
+          "hex": "#333ac8",
+          "coverage": 0.0937
+        },
+        {
+          "hex": "#939df6",
+          "coverage": 0.0365
+        },
+        {
+          "hex": "#747ef4",
+          "coverage": 0.0311
+        },
+        {
+          "hex": "#5760ee",
+          "coverage": 0.0247
+        }
+      ],
+      "detail": {
+        "energy": 31.9571
+      },
+      "medium": "raster",
+      "plate": "assets/plates/hero-architecture.png",
+      "text": null
+    },
+    {
+      "id": "footer-ground",
+      "kind": "chrome",
+      "note": "Full-width deep navy footer background behind three link groups and the skyline.",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0,
+        "y": 0.8103,
+        "w": 1,
+        "h": 0.1897
+      },
+      "px": {
+        "x": 0,
+        "y": 1640,
+        "w": 1440,
+        "h": 384
+      },
+      "aspect": 3.75,
+      "palette": [
+        {
+          "hex": "#090976",
+          "coverage": 0.8884
+        },
+        {
+          "hex": "#2e34b6",
+          "coverage": 0.0385
+        },
+        {
+          "hex": "#7f8af1",
+          "coverage": 0.0286
+        },
+        {
+          "hex": "#5c67ea",
+          "coverage": 0.0229
+        },
+        {
+          "hex": "#a1acf5",
+          "coverage": 0.0217
+        }
+      ],
+      "detail": {
+        "energy": 33.9989
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "footer-explore-heading",
+      "kind": "text",
+      "note": "Bold Jelajahi heading above the footer exploration links.",
+      "grid": null,
+      "box": {
+        "x": 0.0903,
+        "y": 0.832,
+        "w": 0.075,
+        "h": 0.0153
+      },
+      "px": {
+        "x": 130,
+        "y": 1684,
+        "w": 108,
+        "h": 31
+      },
+      "aspect": 3.4839,
+      "palette": [
+        {
+          "hex": "#0c0c71",
+          "coverage": 0.5917
+        },
+        {
+          "hex": "#f1f1f6",
+          "coverage": 0.1694
+        },
+        {
+          "hex": "#605ea0",
+          "coverage": 0.0972
+        },
+        {
+          "hex": "#3a3a89",
+          "coverage": 0.0722
+        },
+        {
+          "hex": "#bbbcda",
+          "coverage": 0.0694
+        }
+      ],
+      "detail": {
+        "energy": 40.7257
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 25.2,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.5763,
+          "advTall": 0.1788,
+          "advX": 0.616,
+          "gap": 0.1192,
+          "xRatio": 0.6666,
+          "stemW": 0.1735,
+          "contrast": 1.2035,
+          "serif": 0.7186,
+          "densTall": 0.7567,
+          "densX": 0.6408,
+          "weight": 0.7567
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "footer-explore-regulations",
+      "kind": "text",
+      "note": "Peraturan link in the footer's Jelajahi group.",
+      "grid": null,
+      "box": {
+        "x": 0.0903,
+        "y": 0.8557,
+        "w": 0.0639,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 130,
+        "y": 1732,
+        "w": 92,
+        "h": 29
+      },
+      "aspect": 3.1724,
+      "palette": [
+        {
+          "hex": "#0c0d76",
+          "coverage": 0.7138
+        },
+        {
+          "hex": "#e0dfed",
+          "coverage": 0.0862
+        },
+        {
+          "hex": "#7b7cb3",
+          "coverage": 0.0828
+        },
+        {
+          "hex": "#191a6b",
+          "coverage": 0.069
+        },
+        {
+          "hex": "#433e97",
+          "coverage": 0.0483
+        }
+      ],
+      "detail": {
+        "energy": 29.2284
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 18.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.8856,
+          "advTall": 0.9259,
+          "advX": 0.8856,
+          "gap": 0.0805,
+          "xRatio": 0.7479,
+          "stemW": 0.1548,
+          "contrast": 1.0503,
+          "serif": null,
+          "densTall": 0.4445,
+          "densX": 0.5186,
+          "weight": 0.4445
+        },
+        "widthClass": "wide",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "footer-explore-data",
+      "kind": "text",
+      "note": "Data Pidana link in the footer's Jelajahi group.",
+      "grid": null,
+      "box": {
+        "x": 0.0903,
+        "y": 0.875,
+        "w": 0.0694,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 130,
+        "y": 1771,
+        "w": 100,
+        "h": 29
+      },
+      "aspect": 3.4483,
+      "palette": [
+        {
+          "hex": "#0b0c77",
+          "coverage": 0.6839
+        },
+        {
+          "hex": "#c8c9e3",
+          "coverage": 0.1032
+        },
+        {
+          "hex": "#171765",
+          "coverage": 0.0774
+        },
+        {
+          "hex": "#8183b9",
+          "coverage": 0.0677
+        },
+        {
+          "hex": "#5d5c9d",
+          "coverage": 0.0677
+        }
+      ],
+      "detail": {
+        "energy": 32.9912
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 7,
+          "capHeightPx": 19.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6532,
+          "advTall": 0.6663,
+          "advX": 0.4181,
+          "gap": 0.0653,
+          "xRatio": 0.721,
+          "stemW": 0.1365,
+          "contrast": 0.9078,
+          "serif": 2.2707,
+          "densTall": 0.4762,
+          "densX": 0.5961,
+          "weight": 0.4762
+        },
+        "widthClass": "compressed",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "footer-explore-map",
+      "kind": "text",
+      "note": "Peta Relevansi link in the footer's Jelajahi group.",
+      "grid": null,
+      "box": {
+        "x": 0.0903,
+        "y": 0.8943,
+        "w": 0.0875,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 130,
+        "y": 1810,
+        "w": 126,
+        "h": 29
+      },
+      "aspect": 4.3448,
+      "palette": [
+        {
+          "hex": "#0b0c76",
+          "coverage": 0.6469
+        },
+        {
+          "hex": "#585a9c",
+          "coverage": 0.1012
+        },
+        {
+          "hex": "#8888ba",
+          "coverage": 0.0988
+        },
+        {
+          "hex": "#2f3285",
+          "coverage": 0.0864
+        },
+        {
+          "hex": "#d3d3ea",
+          "coverage": 0.0667
+        }
+      ],
+      "detail": {
+        "energy": 39.881
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 5,
+          "capHeightPx": 18,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6947,
+          "advTall": 0.6947,
+          "advX": 1.2922,
+          "gap": 0.0695,
+          "xRatio": 0.7736,
+          "stemW": 0.1661,
+          "contrast": 1.0122,
+          "serif": null,
+          "densTall": 0.585,
+          "densX": 0.5736,
+          "weight": 0.585
+        },
+        "widthClass": "wide",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "footer-guide-heading",
+      "kind": "text",
+      "note": "Bold Panduan Demo heading above its footer link.",
+      "grid": null,
+      "box": {
+        "x": 0.3931,
+        "y": 0.832,
+        "w": 0.1306,
+        "h": 0.0153
+      },
+      "px": {
+        "x": 566,
+        "y": 1684,
+        "w": 188,
+        "h": 31
+      },
+      "aspect": 6.0645,
+      "palette": [
+        {
+          "hex": "#0c0c74",
+          "coverage": 0.6296
+        },
+        {
+          "hex": "#eeeff4",
+          "coverage": 0.1744
+        },
+        {
+          "hex": "#8f90c2",
+          "coverage": 0.0694
+        },
+        {
+          "hex": "#bfbedc",
+          "coverage": 0.0664
+        },
+        {
+          "hex": "#363585",
+          "coverage": 0.0602
+        }
+      ],
+      "detail": {
+        "energy": 60.2087
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 10,
+          "capHeightPx": 23.1,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6499,
+          "advTall": 0.7148,
+          "advX": 0.6499,
+          "gap": 0.1083,
+          "xRatio": 0.7264,
+          "stemW": 0.1827,
+          "contrast": 1.1134,
+          "serif": 0.6532,
+          "densTall": 0.5479,
+          "densX": 0.6032,
+          "weight": 0.5479
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "footer-guide-link",
+      "kind": "text",
+      "note": "Panduan Demo link in the center footer group.",
+      "grid": null,
+      "box": {
+        "x": 0.3931,
+        "y": 0.8557,
+        "w": 0.1083,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 566,
+        "y": 1732,
+        "w": 156,
+        "h": 29
+      },
+      "aspect": 5.3793,
+      "palette": [
+        {
+          "hex": "#0a0a75",
+          "coverage": 0.7198
+        },
+        {
+          "hex": "#28277c",
+          "coverage": 0.0806
+        },
+        {
+          "hex": "#e7e6f3",
+          "coverage": 0.0766
+        },
+        {
+          "hex": "#5959a5",
+          "coverage": 0.0625
+        },
+        {
+          "hex": "#bebede",
+          "coverage": 0.0605
+        }
+      ],
+      "detail": {
+        "energy": 45.7179
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 9,
+          "capHeightPx": 18.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.7034,
+          "advTall": 0.7846,
+          "advX": 0.6629,
+          "gap": 0.0812,
+          "xRatio": 0.7718,
+          "stemW": 0.1526,
+          "contrast": 0.9716,
+          "serif": null,
+          "densTall": 0.471,
+          "densX": 0.5075,
+          "weight": 0.471
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "footer-about-heading",
+      "kind": "text",
+      "note": "Bold Tentang heading above the footer identity link.",
+      "grid": null,
+      "box": {
+        "x": 0.6882,
+        "y": 0.832,
+        "w": 0.0813,
+        "h": 0.0153
+      },
+      "px": {
+        "x": 991,
+        "y": 1684,
+        "w": 117,
+        "h": 31
+      },
+      "aspect": 3.7742,
+      "palette": [
+        {
+          "hex": "#0a0b72",
+          "coverage": 0.5638
+        },
+        {
+          "hex": "#efeff5",
+          "coverage": 0.1709
+        },
+        {
+          "hex": "#212175",
+          "coverage": 0.0995
+        },
+        {
+          "hex": "#41408d",
+          "coverage": 0.0918
+        },
+        {
+          "hex": "#bbbcd9",
+          "coverage": 0.074
+        }
+      ],
+      "detail": {
+        "energy": 39.5575
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 7,
+          "capHeightPx": 22,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6829,
+          "advTall": 0.5463,
+          "advX": 0.6829,
+          "gap": 0.1024,
+          "xRatio": 0.783,
+          "stemW": 0.1867,
+          "contrast": 1.1094,
+          "serif": null,
+          "densTall": 0.5093,
+          "densX": 0.6079,
+          "weight": 0.5093
+        },
+        "widthClass": "normal",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "footer-about-link",
+      "kind": "text",
+      "note": "Pusat Informasi Pidana link in the right footer group.",
+      "grid": null,
+      "box": {
+        "x": 0.6882,
+        "y": 0.8557,
+        "w": 0.1771,
+        "h": 0.0143
+      },
+      "px": {
+        "x": 991,
+        "y": 1732,
+        "w": 255,
+        "h": 29
+      },
+      "aspect": 8.7931,
+      "palette": [
+        {
+          "hex": "#0a0a74",
+          "coverage": 0.6733
+        },
+        {
+          "hex": "#26277b",
+          "coverage": 0.1093
+        },
+        {
+          "hex": "#8787bb",
+          "coverage": 0.0857
+        },
+        {
+          "hex": "#5957a0",
+          "coverage": 0.0671
+        },
+        {
+          "hex": "#b5b5d8",
+          "coverage": 0.0646
+        }
+      ],
+      "detail": {
+        "energy": 72.4149
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 17,
+          "capHeightPx": 18.6,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6455,
+          "advTall": 0.6993,
+          "advX": 0.6455,
+          "gap": 0.0807,
+          "xRatio": 0.7475,
+          "stemW": 0.1596,
+          "contrast": 1.0487,
+          "serif": null,
+          "densTall": 0.4791,
+          "densX": 0.5279,
+          "weight": 0.4791
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "footer-skyline",
+      "kind": "plate",
+      "note": "White and pale-blue pixel-art skyline of Indonesian buildings, temples, and houses on the dark footer ground; cropped at the page bottom.",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0,
+        "y": 0.9091,
+        "w": 1,
+        "h": 0.0909
+      },
+      "px": {
+        "x": 0,
+        "y": 1840,
+        "w": 1440,
+        "h": 184
+      },
+      "aspect": 7.8261,
+      "palette": [
+        {
+          "hex": "#090a74",
+          "coverage": 0.757
+        },
+        {
+          "hex": "#7c88ed",
+          "coverage": 0.0699
+        },
+        {
+          "hex": "#5b65e5",
+          "coverage": 0.0615
+        },
+        {
+          "hex": "#262bb7",
+          "coverage": 0.0594
+        },
+        {
+          "hex": "#a0abf3",
+          "coverage": 0.0521
+        }
+      ],
+      "detail": {
+        "energy": 55.0047
+      },
+      "medium": "raster",
+      "plate": "assets/plates/footer-skyline.png",
+      "text": null
+    }
+  ],
+  "compSha256": "bf6d1b54be6cd9c3da6f328212fef12e922a10f8a71a89a2d04835a4e0381aa8",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "4c84eb5429a8550b77ea95fa0ca41b7f4435da2e91c51d79559bf0e9a02aa933"
+  }
+}

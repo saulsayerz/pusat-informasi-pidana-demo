@@ -1,16 +1,19 @@
 # Demo Pusat Informasi Pidana
 
-Static, client-side demo intended for GitHub Pages at
-<https://saulsayerz.github.io/pusat-informasi-pidana-demo/>. To preview locally, run:
+Demo menggunakan React, Vite, Tailwind CSS v4, Manrope lokal, dan komponen shadcn. Katalog Peraturan, pembaca KUHP/KUHAP, Data Pidana, Studio Editorial, serta Peta Relevansi menggunakan konten contoh untuk demonstrasi tender.
+
+## Pengembangan lokal
+
+Gunakan Node.js 24 seperti pada GitHub Actions.
 
 ```sh
-python3 -m http.server 8000 --directory site
+cd site
+npm ci
+npm run dev
 ```
 
-Open `http://localhost:8000/#/peta-relevansi` to use the Peta Relevansi workspace. It provides a local, deterministic legal graph demo with a prompt composer, follow-up analysis, interactive legal reference and relationship details, and an accessible graph explorer. Analysis uses curated example records in the browser; it does not send prompts to a server or invoke an AI model.
+Buka `http://localhost:5173/pusat-informasi-pidana-demo/`. Gunakan `npm run build` untuk membangun `site/dist/` dan `npm run preview` untuk melihat hasil build di port 4173.
 
-The graph's source links point to regulation-level official records. Article-level text and current legal status are not asserted unless the interface explicitly provides a verified record. Treat the examples as illustrative and check official sources before relying on legal information.
+Gunakan `#/peraturan`, `#/kuhp`, `#/kuhap`, `#/data`, `#/cms`, dan `#/peta-relevansi` untuk membuka alur demo langsung. Publikasi dan dataset sintetis Studio Editorial tersimpan di browser tempat pengujian.
 
-The Pages workflow publishes only `site/`, without a build or package install. Local `docs/` planning material is intentionally ignored by Git and excluded from the public artifact.
-
-This is a tender-work-plan demo, not a production system. Content is illustrative and is not legal advice.
+Token warna, tipografi, radius, dan fokus ada di `site/src/theme.css` dan didokumentasikan di [DESIGN.md](DESIGN.md). Komponen bersama ada di `site/src/components/`. GitHub Actions membangun dan menerbitkan `site/dist/` ke GitHub Pages.

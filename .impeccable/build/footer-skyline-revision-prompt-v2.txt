@@ -1,0 +1,11 @@
+Use case: illustration-story
+Asset type: transparent retro game-pixel footer skyline for a website
+Primary request: Recreate the approved skyline as flat 8-bit pixel art, not a drawn illustration. Build it from large, unmistakable hard-edged square pixel clusters.
+Input images: Image 1 is the approved comp crop. Use only its skyline silhouette, city order, scale, and spacing as reference.
+Scene/backdrop: true transparent alpha; the page supplies deep ink blue.
+Subject: the same continuous Indonesian city silhouette with a left-of-center tiered pagoda, central stupa and temples, traditional houses, mountains, palms, sparse clouds and thin base line.
+Style/medium: authentic low-res 8-bit video-game sprite art. Strict coarse grid of uniform square blocks, each block flat and unblended, crisp 90-degree corners, no subpixel shapes. Simplify roof and mountain details into chunky pixel clusters. Limit the drawing to four flat opaque foreground colors (white and three pale-blue shades). Pixels should be large enough to read as squares after display at 1440x184 CSS pixels.
+Composition/framing: match the comp's skyline silhouette and full left-to-right sequence exactly; preserve the distinctive temple positions and relative heights. No crop, no added margin, no zoom.
+Color palette: solid white and pale blue only; transparent gaps.
+Text (verbatim): none.
+Constraints: no painting, no illustrative line art, no outline strokes, no antialiasing, no smooth curves, no gradients, no texture, no shading, no glow or halo, no cyan, no background fill, no checkerboard, no extra objects or letters.

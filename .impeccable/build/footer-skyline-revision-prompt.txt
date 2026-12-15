@@ -1,0 +1,11 @@
+Use case: illustration-story
+Asset type: transparent pixel-art footer skyline plate for a website
+Primary request: Recreate the approved skyline as unmistakable low-resolution game pixel art. The result must look built from visible, hard-edged square pixel clusters, not an illustration, painting, or outlined drawing.
+Input images: Image 1 is the approved comp crop. Treat it as the exact silhouette, left-to-right order, scale, and spacing reference.
+Scene/backdrop: genuine transparent alpha; the page supplies a deep navy ink ground.
+Subject: the same continuous Indonesian skyline in the crop: traditional houses, temples, a tall tiered pagoda left of center, central stupa and temple cluster, mountains, palms, small clouds, and a thin pixel baseline.
+Style/medium: authentic low-res game-pixel treatment. Construct every roof, mountain, cloud, palm, and temple from distinct square pixels in stepped clusters with crisp 90-degree pixel corners. Use a coarse, consistent pixel grid; individual square blocks must remain visually legible at the final 1440-by-184 CSS display size. Flat color cells only, with no gradients.
+Composition/framing: preserve the crop's full panorama, city silhouette, relative building positions, heights and gaps; no crop, no added margin, no zoom.
+Color palette: only solid white and a small range of pale periwinkle/blue pixels over transparency. The page supplies deep ink blue.
+Text (verbatim): none.
+Constraints: no page background, no navy fill, no anti-aliased drawn outlines, no brush or painterly shading, no textured rendering, no soft edges, no glow, no halos, no cyan/turquoise, no extra objects, no letters, no checkerboard.

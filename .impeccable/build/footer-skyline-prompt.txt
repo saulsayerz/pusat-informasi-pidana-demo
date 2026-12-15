@@ -1,0 +1,12 @@
+Use case: illustration-story
+Asset type: transparent footer skyline plate for a website
+Primary request: Recreate the pixel-art skyline from the approved comp crop as a production PNG at 2160x276 pixels (aspect 7.826:1). Preserve genuine transparent alpha around all artwork and through gaps between buildings.
+Input images: Image 1 is the approved comp crop and exact visual reference.
+Scene/backdrop: no page ground; transparent output.
+Subject: the continuous low Indonesian skyline of small houses, temples, a central stupa/temple, mountains, palms, and pixel clouds shown in the crop.
+Style/medium: precise blue-white pixel art, same pixel clusters, silhouette, detail, scale and edge quality as the reference.
+Composition/framing: match the full-width crop exactly from left to right, retaining the relative size and position of every building, mountain and cloud; no crop, no enlargement, no added margin. The comp crop shows the skyline against a dark navy footer ground; remove that page ground to true alpha while preserving all white and pale-blue painted pixels. The base and fine floor details must remain part of the art.
+Lighting/mood: crisp luminous pixel strokes against transparency, no glow or halo.
+Color palette: solid white and pale blue pixels; retain no opaque navy background.
+Text (verbatim): none.
+Constraints: no page ground, no opaque or semi-transparent navy fill, no lettering, no new objects, no gradients, no shadow, no baked checkerboard, no halo.

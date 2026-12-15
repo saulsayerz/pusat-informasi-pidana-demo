@@ -1,0 +1,12 @@
+Use case: illustration-story
+Asset type: approved comp plate for a website hero
+Primary request: Recreate the comp crop as a clean production raster at 1785x1725 pixels (aspect 1.035:1). This must contain only the square-pixel Roman archive façade illustration.
+Input images: Image 1 is the approved comp crop and exact visual reference.
+Scene/backdrop: pale blue-gray field (#e4e9f8) like the crop, opaque full-frame.
+Subject: the wide Roman temple facade, rooflines, colonnade and sparse floating pixel field, exactly as in the crop.
+Style/medium: precise digital pixel mosaic made from tiny square tiles, same softened edges, opacity, density, scale, palette, and fade as the reference.
+Composition/framing: Match the crop's spatial arrangement and scale exactly. Keep the wide temple on the right; pixels taper and fade toward the left and lower edge. Do not enlarge the subject or shift it. The source crop contains a small fragment of a rounded search box at its very top edge; remove that interface fragment completely, reconstruct the pale ground there, and preserve the architecture only.
+Lighting/mood: retain the subtle pale-blue ground and soft pixel edges.
+Color palette: sampled pale blue-gray, deep and electric blue, white and small restrained yellow pixels, matching the crop.
+Text (verbatim): none.
+Constraints: no words, no buttons, no input field, no borders, no UI, no footer, no new motifs, no background gradient changes; preserve composition and only remove the search UI remnant.

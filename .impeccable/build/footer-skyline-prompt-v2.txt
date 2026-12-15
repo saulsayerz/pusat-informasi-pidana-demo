@@ -1,0 +1,11 @@
+Use case: illustration-story
+Asset type: transparent footer skyline plate for a website
+Primary request: Redraw the same full-width pixel-art skyline as a clean transparent PNG cutout, matching the reference silhouette and spacing.
+Input images: Image 1 is the approved comp crop. Use it for exact order, silhouettes and spacing, but redraw the pixel marks cleanly.
+Scene/backdrop: genuine transparent alpha; the website supplies a deep navy ground.
+Subject: the same low continuous Indonesian skyline: small traditional houses, temples, central stupa and temple clusters, mountains, palms, clouds and thin base line.
+Style/medium: flat, crisp pixel art built from small stepped square clusters, no painterly texture. Use solid white and pale periwinkle-blue pixels only. Preserve gaps and holes as transparent. Match the simple low-resolution image character of the comp.
+Composition/framing: full panorama, every structure in the same left-to-right order and same relative scale as the reference, with the tallest pagoda left of center and the stupa near center. Keep the ground-level thin pixel line. No crop, no added margin.
+Color palette: pure white and pale blue only. Absolutely no cyan, turquoise, green, purple glow, or navy pixels.
+Text (verbatim): none.
+Constraints: no opaque/colored background, no glow, no halo, no soft shadow, no checkerboard, no lettering, no added buildings, no extra objects.

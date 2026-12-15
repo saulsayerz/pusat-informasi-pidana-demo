@@ -1,0 +1,32 @@
+{
+  "allowUncovered": true,
+  "regions": [
+    {"id":"brand-name","kind":"text","pixelBox":{"x":84,"y":43,"w":405,"h":39},"note":"Dark blue Pusat Informasi Pidana wordmark at the top left."},
+    {"id":"nav-peraturan","kind":"text","pixelBox":{"x":714,"y":45,"w":109,"h":29},"note":"Peraturan navigation link in the top right row."},
+    {"id":"nav-data-pidana","kind":"text","pixelBox":{"x":859,"y":45,"w":139,"h":29},"note":"Data Pidana navigation link in the top row."},
+    {"id":"nav-peta-relevansi","kind":"text","pixelBox":{"x":1030,"y":45,"w":157,"h":29},"note":"Peta Relevansi navigation link in the top row."},
+    {"id":"nav-panduan-demo","kind":"text","pixelBox":{"x":1224,"y":45,"w":154,"h":29},"note":"Panduan Demo navigation link at the far right."},
+    {"id":"hero-title","kind":"text","pixelBox":{"x":194,"y":217,"w":1054,"h":76},"note":"Large centered headline reading Temukan peraturan pidana."},
+    {"id":"hero-description","kind":"text","pixelBox":{"x":255,"y":322,"w":932,"h":40},"note":"Centered sentence describing the tender demo below the headline."},
+    {"id":"search-label","kind":"text","pixelBox":{"x":230,"y":394,"w":210,"h":38},"note":"Left-aligned Cari peraturan label immediately above the search control."},
+    {"id":"search-field","kind":"control","pixelBox":{"x":233,"y":446,"w":974,"h":99},"container":true,"note":"Wide pale search input with thin lavender outline and rounded ends."},
+    {"id":"search-icon","kind":"control","pixelBox":{"x":273,"y":477,"w":37,"h":37},"note":"Blue magnifying glass icon at the left inside the search control."},
+    {"id":"search-placeholder","kind":"text","pixelBox":{"x":365,"y":478,"w":475,"h":35},"note":"Placeholder asking for a regulation name, number, or topic."},
+    {"id":"search-button","kind":"control","pixelBox":{"x":1036,"y":459,"w":160,"h":76},"note":"Electric blue rounded submit button at the right of the search field."},
+    {"id":"search-button-label","kind":"text","pixelBox":{"x":1084,"y":480,"w":64,"h":30},"note":"White Cari label centered inside the electric blue submit button."},
+    {"id":"shortcut-kuhp","kind":"text","pixelBox":{"x":593,"y":576,"w":77,"h":34},"note":"Underlined blue KUHP quick-start link centered below search."},
+    {"id":"shortcut-divider","kind":"control","pixelBox":{"x":711,"y":576,"w":8,"h":32},"note":"Thin blue vertical separator between the two quick-start links."},
+    {"id":"shortcut-kuhap","kind":"text","pixelBox":{"x":761,"y":576,"w":98,"h":34},"note":"Underlined blue KUHAP quick-start link centered below search."},
+    {"id":"hero-architecture","kind":"plate","pixelBox":{"x":250,"y":490,"w":1190,"h":1150},"bleed":true,"note":"Large illustration of a Roman archive facade made from sparse blue, white, and limited yellow square pixels, fading toward the left and bottom before the footer overlays its lower edge."},
+    {"id":"footer-ground","kind":"chrome","pixelBox":{"x":0,"y":1640,"w":1440,"h":384},"container":true,"note":"Full-width deep navy footer background behind three link groups and the skyline."},
+    {"id":"footer-explore-heading","kind":"text","pixelBox":{"x":130,"y":1684,"w":108,"h":31},"note":"Bold Jelajahi heading above the footer exploration links."},
+    {"id":"footer-explore-regulations","kind":"text","pixelBox":{"x":130,"y":1732,"w":92,"h":29},"note":"Peraturan link in the footer's Jelajahi group."},
+    {"id":"footer-explore-data","kind":"text","pixelBox":{"x":130,"y":1771,"w":100,"h":29},"note":"Data Pidana link in the footer's Jelajahi group."},
+    {"id":"footer-explore-map","kind":"text","pixelBox":{"x":130,"y":1810,"w":126,"h":29},"note":"Peta Relevansi link in the footer's Jelajahi group."},
+    {"id":"footer-guide-heading","kind":"text","pixelBox":{"x":566,"y":1684,"w":188,"h":31},"note":"Bold Panduan Demo heading above its footer link."},
+    {"id":"footer-guide-link","kind":"text","pixelBox":{"x":566,"y":1732,"w":156,"h":29},"note":"Panduan Demo link in the center footer group."},
+    {"id":"footer-about-heading","kind":"text","pixelBox":{"x":991,"y":1684,"w":117,"h":31},"note":"Bold Tentang heading above the footer identity link."},
+    {"id":"footer-about-link","kind":"text","pixelBox":{"x":991,"y":1732,"w":255,"h":29},"note":"Pusat Informasi Pidana link in the right footer group."},
+    {"id":"footer-skyline","kind":"plate","pixelBox":{"x":0,"y":1840,"w":1440,"h":184},"note":"White and pale-blue pixel-art skyline of Indonesian buildings, temples, and houses on the dark footer ground; cropped at the page bottom.","bleed":true}
+  ]
+}

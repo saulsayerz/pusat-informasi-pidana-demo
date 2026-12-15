@@ -1,0 +1,11 @@
+Use case: illustration-story
+Asset type: approved comp plate for a website hero
+Primary request: Create a clean production illustration at the reference's aspect and composition, only the square-pixel Roman archive facade. This is a fresh redraw from the crop, not a crop or pixel-for-pixel copy.
+Input images: Image 1 is the approved comp crop for subject, placement, palette, and style only.
+Scene/backdrop: opaque pale blue-gray field matching the comp.
+Subject: same Roman archive / temple facade with roofline, colonnade, white pixel field and limited yellow accents.
+Style/medium: precise digital mosaic of small square tiles. Re-create the tile pattern with slight natural variation in individual tile placement, edge grouping, and tile shading while preserving the same overall silhouette, scale, composition and color balance. Do not reproduce the exact source pixels or simply resample the crop.
+Composition/framing: same scale and full placement as the crop; wide building on the right, sparse blue tiles fade left and lower, dense white tiles rise at upper right. Cleanly remove the search-field fragment at the very top of the reference, rebuilding only the pale ground.
+Color palette: pale blue-gray, electric and dark blue, white, and a small restrained yellow accent. No other colors.
+Text (verbatim): none.
+Constraints: no text, no buttons, no input field, no UI, no footer, no new motifs, no borders, no gradients beyond the source ground, no crop-resampling.

@@ -1,0 +1,145 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@font-face {
+  font-family: 'Manrope Variable';
+  src: url('./assets/fonts/manrope-latin-wght-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope Variable';
+  src: url('./assets/fonts/manrope-latin-ext-wght-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@theme {
+  --font-sans: 'Manrope Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Manrope Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 500;
+  --font-weight-bold: 500;
+
+  --color-background: #e4e9f8;
+  --color-surface: oklch(1 0 0);
+  --color-foreground: #15146e;
+  --color-muted: oklch(0.46 0.07 281);
+  --color-muted-foreground: oklch(0.46 0.07 281);
+  --color-primary: #160cf4;
+  --color-primary-hover: #160dbb;
+  --color-on-primary: oklch(1 0 0);
+  --color-primary-foreground: oklch(1 0 0);
+  --color-secondary: #fbefbd;
+  --color-secondary-foreground: #15146e;
+  --color-accent: #fbefbd;
+  --color-accent-foreground: #15146e;
+  --color-highlight: #f3cf53;
+  --color-highlight-ink: #806014;
+  --color-highlight-foreground: #15146e;
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: #15146e;
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: #15146e;
+  --color-destructive: oklch(0.58 0.22 26);
+  --color-destructive-foreground: oklch(1 0 0);
+  --color-footer: #0e0e70;
+  --color-subtle: oklch(0.90 0.04 269);
+  --color-border: oklch(0.82 0.045 269);
+  --color-control-border: oklch(0.55 0.06 281);
+  --color-focus: #160cf4;
+  --color-ring: #160cf4;
+  --color-ring-offset: oklch(1 0 0);
+
+  --radius-control: 0.375rem;
+  --radius-panel: 0.75rem;
+}
+
+@layer base {
+  :root[data-large-text] {
+    font-size: 125%;
+  }
+
+  :root[data-high-contrast] {
+    --color-background: #fff;
+    --color-surface: #fff;
+    --color-foreground: #111;
+    --color-muted: #343434;
+    --color-muted-foreground: #343434;
+    --color-primary: #15049c;
+    --color-primary-hover: #100377;
+    --color-footer: #111;
+    --color-accent: #e1e4f9;
+    --color-accent-foreground: #111;
+    --color-secondary: #e1e4f9;
+    --color-secondary-foreground: #111;
+    --color-control-border: #333;
+    --color-border: #545454;
+    --color-focus: #15049c;
+    --color-ring: #15049c;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply min-h-dvh bg-background font-sans text-foreground antialiased;
+    font-weight: 400;
+  }
+
+  h1, h2, h3 {
+    @apply font-heading;
+    font-weight: 500;
+  }
+
+  [data-portal-content] :is(h1, h2, h3) {
+    text-wrap: balance;
+  }
+
+  [data-portal-content] p {
+    max-inline-size: 61ch;
+    text-wrap: pretty;
+  }
+
+  [data-portal-content] :is(dd, li) {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-focus;
+  }
+
+  ::selection {
+    background: var(--color-highlight);
+    color: var(--color-highlight-foreground);
+  }
+}
+
+@layer components {
+  nav[aria-label='Navigasi utama'] a[aria-current='page'],
+  nav[aria-label='Navigasi utama'] a:hover,
+  nav[aria-label='Navigasi utama'] button:hover,
+  nav[aria-label='Navigasi utama'] button[aria-expanded='true'] {
+    background-color: transparent;
+    color: var(--color-highlight-ink);
+    text-decoration-line: underline;
+    text-decoration-color: currentColor;
+    text-underline-offset: 0.25em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-slot='sheet-content'],
+  [data-slot='sheet-overlay'],
+  [data-slot='dropdown-menu-content'] {
+    animation: none;
+    transition: none;
+  }
+}
