@@ -6,6 +6,9 @@ const levelFrom = (unit) => unit.level || (/^buku/i.test(unit.id || unit.label) 
 export function getReaderTree(rule, versionId) {
   const demo = readerDemo[rule?.id];
   if (demo) return demo.trees[versionId] || demo.trees.awal;
+  const version = rule?.versions?.find(v => v.id === versionId);
+  if (Array.isArray(version?.hierarchy)) return version.hierarchy;
+  if (Array.isArray(version?.units)) return version.units;
   if (Array.isArray(rule?.hierarchy)) return rule.hierarchy;
   if (Array.isArray(rule?.structure)) return rule.structure;
   const units = Array.isArray(rule?.units) ? rule.units : [];

@@ -75,7 +75,7 @@ export default function PortalLayout({ children, current, title }) {
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <a href="#main-content" className="fixed start-4 top-4 z-50 -translate-y-24 rounded-control bg-surface p-3 focus:translate-y-0" onClick={event => {
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50 focus:rounded-control focus:bg-surface focus:p-3" onClick={event => {
         event.preventDefault()
         const main = document.getElementById('main-content')
         main?.focus()
