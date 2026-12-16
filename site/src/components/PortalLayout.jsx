@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { ChevronDown, Menu } from 'lucide-react'
 import { routeHref } from '../routes.js'
+import AccessibilityPanel from './AccessibilityPanel.jsx'
 import PortalFooter from './PortalFooter.jsx'
 import {
   DropdownMenu,
@@ -82,8 +83,8 @@ export default function PortalLayout({ children, current, title }) {
       }}>Lewati ke konten utama</a>
       <header className="border-b">
         <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
-          <a href={routeHref()} className="inline-flex min-h-11 items-center text-lg">Pusat Informasi Pidana</a>
-          <Navigation current={current} />
+          <a href={routeHref()} className="inline-flex min-h-11 items-center text-base sm:text-lg">Pusat Informasi Pidana</a>
+          <div className="flex items-center gap-2"><Navigation current={current} /><AccessibilityPanel /></div>
         </div>
       </header>
       <main id="main-content" data-portal-content tabIndex={-1} className="grow">{children}</main>
