@@ -48,3 +48,7 @@ PRD lokal di `docs/PRD.md` mencatat skenario dan kriteria penerimaan demo. Arsip
 ## Accessibility & Inclusion
 
 Target PRD adalah WCAG 2.2 AA. Alur evaluasi perlu mendukung perangkat seluler, navigasi keyboard, pembaca layar, pembesaran teks, preferensi gerak yang dikurangi, dan kontras tinggi. Tautan ke bagian dokumen menempatkan fokus pada judul bagian. Hubungan dalam Peta Relevansi juga dapat dieksplorasi sebagai teks lewat keyboard.
+
+## Completion update — December 2026
+
+People with disabilities are primary users across catalogue, reader, data, and editorial journeys. The demo supplies persistent large text and high contrast preferences, keyboard navigation, visible focus, reduced motion, result announcements, responsive reflow and text alternatives to charts. WCAG 2.2 AA is the target; this does not claim certification or disability participant testing. The approved inventory and optional reader contracts are recorded in the local PRD at `docs/PRD.md`.
