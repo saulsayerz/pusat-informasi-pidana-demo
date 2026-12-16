@@ -1,11 +1,8 @@
-import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, Check, Copy, Search } from 'lucide-react';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '../../components/ui/tabs.jsx';
+import { useEffect, useRef } from 'react';
+import { ArrowRight, Check, ChevronDown, Search } from 'lucide-react';
 import Button from '../../components/Button.jsx';
 import Input from '../../components/Input.jsx';
 import { filterCatalog, getRules, readCatalogFilters, writeCatalogFilters } from '../../domain/catalog.js';
-import { safeSourceUrl } from '../../domain/sources.js';
-import { findRule } from '../../domain/catalog.js';
 import { routeHref } from '../../routes.js';
 
 const surface = 'rounded-panel border border-border bg-surface';
@@ -50,10 +47,22 @@ export function CatalogPage({ route }) {
 
   return <div className="mx-auto w-full max-w-6xl px-5 py-9 sm:px-8 sm:py-14">
     <PageHeading title="Peraturan" description="Cari berdasarkan nama, nomor, atau topik. Buka metadata untuk melihat sumber katalog dan contoh struktur baca." />
-    <nav aria-label="Jelajah koleksi" className="mb-8 space-y-4 rounded-panel border border-border p-5">
-      <h2 className="text-lg">Jelajah koleksi contoh</h2>
-      {[["Subjek dan tematik", topics, "topic"], ["Jenis", kinds, "kind"], ["Tahun", years, "year"]].map(([label, options, key]) => <div key={key} className="flex flex-wrap items-center gap-x-4 gap-y-1"><h3 className="text-sm text-muted">{label}</h3>{options.map(option => <a key={option} className="inline-flex min-h-11 items-center text-sm text-primary underline underline-offset-4" href={routeHref(['peraturan'], writeCatalogFilters({ [key]: option }))}>{option}</a>)}</div>)}
-    </nav>
+    <details className="group mb-8 border-y border-border">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 rounded-control py-3 text-base [&::-webkit-details-marker]:hidden">
+        <span>Jelajah koleksi contoh<span className="ml-3 hidden text-sm text-muted sm:inline">Subjek, jenis, dan tahun</span></span>
+        <ChevronDown aria-hidden="true" className="size-4 shrink-0 transition-transform group-open:rotate-180" />
+      </summary>
+      <nav aria-label="Jelajah koleksi" className="divide-y divide-border pb-2">
+        {[["Subjek dan tematik", topics, "topic"], ["Jenis", kinds, "kind"], ["Tahun", years, "year"]].map(([label, options, key]) => <div key={key} className="grid gap-3 py-4 sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-5">
+          <h2 className="text-sm leading-6 text-muted sm:pt-2.5">{label}</h2>
+          <ul className="flex min-w-0 flex-wrap gap-2">{options.map(option => {
+            const selected = filters[key] === option;
+            const href = routeHref(['peraturan'], writeCatalogFilters({ ...filters, [key]: selected ? '' : option }));
+            return <li key={option}><a aria-current={selected ? 'true' : undefined} onClick={() => { submittedHref.current = href; }} className={`inline-flex min-h-11 items-center gap-2 rounded-control border px-3 py-2 text-sm leading-6 transition-colors hover:border-primary hover:bg-surface ${selected ? 'border-primary bg-primary text-on-primary hover:bg-primary-hover' : 'border-border bg-surface text-foreground hover:text-primary'}`} href={href}>{selected && <Check aria-hidden="true" className="size-4 shrink-0" />}{option}</a></li>;
+          })}</ul>
+        </div>)}
+      </nav>
+    </details>
     <div className="grid items-start gap-8 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-10">
       <form key={route.href} onSubmit={submit} className={`${surface} space-y-5 p-5 sm:p-6`} role="search" aria-label="Cari dan saring peraturan">
         <div className="flex items-center gap-2 border-b border-border pb-4"><Search aria-hidden="true" className="size-5 text-primary" /><h2 className="text-lg">Cari dan saring</h2></div>
@@ -92,8 +101,4 @@ export function CatalogPage({ route }) {
 
 function SelectField({ id, name, label, value, options, empty }) {
   return <div className="space-y-2"><label htmlFor={id} className="block text-sm font-medium">{label}</label><select id={id} name={name} defaultValue={value} className="min-h-11 w-full rounded-control border border-control-border bg-surface px-3 py-2 text-base text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus sm:text-sm"><option value="">{empty}</option>{options.map((option) => <option key={option} value={option}>{option}</option>)}</select></div>;
-}
-
-function NotFound() {
-  return <div className="mx-auto w-full max-w-3xl px-5 py-14 sm:px-8"><h1 className="text-3xl">Rekaman tidak ditemukan</h1><p className="mt-3 leading-7 text-muted">Periksa tautan atau kembali ke katalog untuk memilih rekaman yang tersedia.</p><a href={routeHref(['peraturan'])} className={`${crumb} mt-5 mb-3 inline-flex min-h-11 items-center gap-2`}>Kembali ke katalog <ArrowRight aria-hidden="true" className="size-4" /></a></div>;
 }
