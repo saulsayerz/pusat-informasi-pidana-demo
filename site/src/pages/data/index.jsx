@@ -5,6 +5,7 @@ import Button from '../../components/Button.jsx'
 import Input from '../../components/Input.jsx'
 import { Label } from '../../components/ui/label.jsx'
 import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from '../../components/ui/table.jsx'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '../../components/ui/tabs.jsx'
 
 const navigation = [
   ['warehouse', 'Data warehouse'],
@@ -312,12 +313,22 @@ function WarehousePage({ route }) {
           </div>
           <CsvButton rows={rows} filename="data-pidana-simulasi.csv" />
         </div>
-        <YearChart byYear={summary.byYear} />
-        <div className="mb-4">
-          <h3 className="text-lg">Data dalam tabel</h3>
-          <p className="mt-1 text-sm text-muted">Tabel ini memuat baris yang sama dengan hitungan, diagram, dan unduhan.</p>
-        </div>
-        <DataTable rows={rows} caption="Baris simulasi menurut tahun, jenis PUU, kategori, status, dan ancaman." />
+        <Tabs defaultValue="grafik" className="mt-8">
+          <TabsList aria-label="Tampilan hasil data">
+            <TabsTrigger value="grafik">Grafik</TabsTrigger>
+            <TabsTrigger value="tabel">Tabel</TabsTrigger>
+          </TabsList>
+          <TabsContent value="grafik">
+            <YearChart byYear={summary.byYear} />
+          </TabsContent>
+          <TabsContent value="tabel">
+            <div className="mb-4 mt-6">
+              <h3 className="text-lg">Data dalam tabel</h3>
+              <p className="mt-1 text-sm text-muted">Tabel ini memuat baris yang sama dengan hitungan dan unduhan.</p>
+            </div>
+            <DataTable rows={rows} caption="Baris simulasi menurut tahun, jenis PUU, kategori, status, dan ancaman." />
+          </TabsContent>
+        </Tabs>
       </section>
       <p className="mt-9 flex flex-wrap gap-x-6 gap-y-3">
         <a href={dataHref('dataset')} className="text-primary underline underline-offset-4">Buka kamus data →</a>

@@ -11,7 +11,10 @@ function TextLink({ to, children, label }) {
 }
 
 function RecentRegulations() {
-  const recent = getRules().slice(0, 4)
+  const rules = getRules()
+  const recent = rules.slice(0, 4)
+  const kinds = new Set(rules.map((rule) => rule.kind).filter(Boolean))
+  const topics = new Set(rules.map((rule) => rule.topic).filter(Boolean))
   return (
     <section aria-labelledby="home-regulations-title" className="border-t border-border bg-background">
       <div className={sectionClass}>
@@ -22,6 +25,10 @@ function RecentRegulations() {
           </div>
           <TextLink to={['peraturan']}>Lihat semua peraturan</TextLink>
         </div>
+        <p className="mt-5 text-sm leading-6 text-muted" aria-label="Ringkasan koleksi contoh">
+          {rules.length.toLocaleString('id-ID')} peraturan · {kinds.size.toLocaleString('id-ID')} jenis · {topics.size.toLocaleString('id-ID')} tema
+          <span className="ml-2">(termasuk publikasi lokal)</span>
+        </p>
         <ul className="mt-8 divide-y divide-border border-y border-border">
           {recent.map(rule => (
             <li key={rule.id} className="grid grid-cols-[3.5rem_minmax(0,1fr)] items-start gap-x-4 gap-y-2 py-5 sm:grid-cols-[7rem_minmax(0,1fr)_auto] sm:items-center sm:gap-x-8 sm:py-6">

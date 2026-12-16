@@ -273,11 +273,11 @@ function AccessibilityPage() {
       <article className="max-w-[70ch] space-y-8 leading-7">
         <section aria-labelledby="access-target">
           <h2 id="access-target" className="mb-3 text-2xl">Target</h2>
-          <p className="text-muted">Alur yang direncanakan perlu mendukung perangkat seluler, navigasi keyboard, pembaca layar, pembesaran teks, preferensi gerak yang dikurangi, serta kontras tinggi.</p>
+          <p className="text-muted">Prototipe menyediakan pengaturan ukuran teks dan kontras tinggi yang tersimpan di perangkat, termasuk tindakan untuk mengembalikan pengaturan awal. Alur juga ditujukan untuk penggunaan melalui keyboard, pembaca layar, pembesaran, perangkat seluler, dan preferensi gerak yang dikurangi.</p>
         </section>
         <section aria-labelledby="access-review">
           <h2 id="access-review" className="mb-3 text-2xl">Hal yang perlu diuji</h2>
-          <p className="text-muted">Pemeriksaan perlu mencakup kontras semua keadaan, pembesaran hingga 200%, reflow, pembaca layar, urutan fokus, navigasi sentuh, dan tinjauan dengan pengguna penyandang disabilitas. Hasilnya perlu dicatat sebelum membuat klaim kesesuaian.</p>
+          <p className="text-muted">Pemeriksaan lengkap masih perlu mencakup kontras semua keadaan, pembesaran hingga 200%, reflow, pembaca layar, urutan fokus, navigasi sentuh, serta tinjauan dengan pengguna penyandang disabilitas. Hasilnya perlu dicatat sebelum membuat klaim kesesuaian.</p>
         </section>
         <section aria-labelledby="access-contact">
           <h2 id="access-contact" className="mb-3 text-2xl">Masukan</h2>
