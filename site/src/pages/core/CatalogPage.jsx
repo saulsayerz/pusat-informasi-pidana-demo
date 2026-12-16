@@ -50,6 +50,10 @@ export function CatalogPage({ route }) {
 
   return <div className="mx-auto w-full max-w-6xl px-5 py-9 sm:px-8 sm:py-14">
     <PageHeading title="Peraturan" description="Cari berdasarkan nama, nomor, atau topik. Buka metadata untuk melihat sumber katalog dan contoh struktur baca." />
+    <nav aria-label="Jelajah koleksi" className="mb-8 space-y-4 rounded-panel border border-border p-5">
+      <h2 className="text-lg">Jelajah koleksi contoh</h2>
+      {[["Subjek dan tematik", topics, "topic"], ["Jenis", kinds, "kind"], ["Tahun", years, "year"]].map(([label, options, key]) => <div key={key} className="flex flex-wrap items-center gap-x-4 gap-y-1"><h3 className="text-sm text-muted">{label}</h3>{options.map(option => <a key={option} className="inline-flex min-h-11 items-center text-sm text-primary underline underline-offset-4" href={routeHref(['peraturan'], writeCatalogFilters({ [key]: option }))}>{option}</a>)}</div>)}
+    </nav>
     <div className="grid items-start gap-8 lg:grid-cols-[18rem_minmax(0,1fr)] lg:gap-10">
       <form key={route.href} onSubmit={submit} className={`${surface} space-y-5 p-5 sm:p-6`} role="search" aria-label="Cari dan saring peraturan">
         <div className="flex items-center gap-2 border-b border-border pb-4"><Search aria-hidden="true" className="size-5 text-primary" /><h2 className="text-lg">Cari dan saring</h2></div>

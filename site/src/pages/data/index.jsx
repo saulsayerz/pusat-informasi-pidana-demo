@@ -308,7 +308,7 @@ function WarehousePage({ route }) {
       <section className="mt-12" aria-labelledby="warehouse-results-heading">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 id="warehouse-results-heading" className="text-2xl tracking-tight">{summary.count.toLocaleString('id-ID')} entri simulasi</h2>
+            <h2 id="warehouse-results-heading" aria-live="polite" className="text-2xl tracking-tight">{summary.count.toLocaleString('id-ID')} entri simulasi</h2>
             <p className="mt-2 text-sm leading-6 text-muted">{period} Jumlah mengikuti baris contoh yang cocok dengan filter.</p>
           </div>
           <CsvButton rows={rows} filename="data-pidana-simulasi.csv" />
@@ -353,7 +353,7 @@ function InForcePage({ route }) {
       <section className="mt-12" aria-labelledby="inforce-results-heading">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 id="inforce-results-heading" className="text-2xl tracking-tight">{rows.length.toLocaleString('id-ID')} contoh berstatus berlaku</h2>
+            <h2 id="inforce-results-heading" aria-live="polite" className="text-2xl tracking-tight">{rows.length.toLocaleString('id-ID')} contoh berstatus berlaku</h2>
             <p className="mt-2 text-sm leading-6 text-muted">Kumpulan hasil selalu menerapkan filter “Berlaku” dan filter lain yang dipilih.</p>
           </div>
           <CsvButton rows={rows} filename="katalog-berlaku-simulasi.csv" />

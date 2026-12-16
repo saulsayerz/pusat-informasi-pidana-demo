@@ -57,6 +57,8 @@ export function getPublishedRules() {
     id: rule.id, title: rule.title, kind: rule.kind, number: rule.number, year: Number(rule.year),
     topic: rule.topic, summary: rule.summary, source: rule.source, units: Array.isArray(rule.units) ? rule.units : [],
     publishedAt: rule.publishedAt || rule.updated,
+    ...(Array.isArray(rule.hierarchy) ? { hierarchy: rule.hierarchy } : {}),
+    ...(Array.isArray(rule.versions) ? { versions: rule.versions } : {}),
   }));
 }
 
